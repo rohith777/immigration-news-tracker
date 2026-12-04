@@ -1,16 +1,272 @@
 {
-  "generated_at": "2026-12-03T07:29:56+00:00",
-  "item_count": 233,
+  "generated_at": "2026-12-04T07:57:50+00:00",
+  "item_count": 240,
   "items": [
+    {
+      "id": "d55b2779a9f75b65",
+      "title": "Labor Department launches nationwide audit into H-1B visas",
+      "summary": "Labor Department launches nationwide audit into H-1B visas Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sVDFxOTlQbS1SOTFvaHRUeS1BWFo5T0lKWjlGWHFPeFVKS1VoUE1NZWdZWWlnSWJncC1ER3VRSG55NmpsMmZveDBWb29zRkFLa29PSzNR?oc=5",
+      "source_name": "Fox News",
+      "published": "2026-12-04T01:10:13+00:00",
+      "categories": [
+        "H-1B"
+      ]
+    },
+    {
+      "id": "3deb5953cfca617e",
+      "title": "F-1 CPT rules: how 12 months full-time cancels OPT",
+      "summary": "F-1 CPT rules: how 12 months full-time cancels OPT TheRadar",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaTNtR2FKQXh0QUhYVUNjWE1FVnYydHd0YnJTY3JuaXdzS05ud3Y3dTI5aGs1WEphVUxzOUxYRHphT3VMZi1HRDVldFNrTEJRZl9kRjJwLVJWQzRqeVc4anNfd2xUa0sxYmlYTnVGWnpRcUNfTzl5d0VKVG80aEJoN2RSN3RVMG1RZ0xKZlZUNWtjbWplc0x3ZlBaTVo5Wklmanc?oc=5",
+      "source_name": "TheRadar",
+      "published": "2026-12-03T23:40:01+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "cd1328eee7cc1671",
+      "title": "US Lists 100+ Universities Approved For Foreigners To Get Student Visas",
+      "summary": "US Lists 100+ Universities Approved For Foreigners To Get Student Visas Legit News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlc4TGdRN05rVFdzdks2cno4UGd0dndSNVFhMDJkZ2Q2WVBvYTJIM3VOSnIyRmxSVHVCYy1LalJYR1Q0Q25KbWhRU01fNndqSG5BWnVJZlZfdm9VRlZ4VTVWZEFGZ1RDb2NLUXJKTVdnX3dfMTdvTlFsMU1qSUdCVERDZUlQQWFkcmpnd0ROLWV3dXJ1X0E?oc=5",
+      "source_name": "Legit News",
+      "published": "2026-12-03T22:51:44+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "2d2d902f89b166b9",
+      "title": "Employer Immigration Update: H-1B Costs and FY2028 Cap Planning",
+      "summary": "Employer Immigration Update: H-1B Costs and FY2028 Cap Planning Snell & Wilmer",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY191UjJTUXFtay1HTUY5VVpzMHRPVk1WdE1Td25oQ3EwWnVjZVJyXy1vcTBObVBzRjhrc3RESTlrRFdydEJwX29JQXVHd2FTdTNOSFE2OFkxSERfNnVFN3ViR3FZNkVuMDduNkU3QjlOc2otM3Q2cHo5MjRLSjh4MnhuNmk1NmhPZzFuTWVpWFNoQ1Y0MThBQzdfNGdwZw?oc=5",
+      "source_name": "Snell & Wilmer",
+      "published": "2026-12-03T22:47:40+00:00",
+      "categories": [
+        "H-1B"
+      ]
+    },
+    {
+      "id": "d726ddfddce25ad7",
+      "title": "Immigration Attorneys Report Rise in USCIS Payment-Related Rejections",
+      "summary": "Immigration Attorneys Report Rise in USCIS Payment-Related Rejections NepYork",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU1lrVl9IY2Frenltc19VUjEzdllRWFJCZlBPd0pPcVpqTWZoNmNlWnlmZmVidXpYc2t2NGVRTjNob3loWnpqLV94U0pwV3dLQnVCNGxOWHpYVnJmeXFURUtKbFhKN3RDb0xxTkVXYzN1LUxmbkVReDlmNWN5cDFoNTdmY2tOUC1hVWYyelkxWUNZTE9EdlFHemtGYVJkTmRtaHZR?oc=5",
+      "source_name": "NepYork",
+      "published": "2026-12-03T22:41:36+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
+      "id": "6bc71c69ecbad67c",
+      "title": "IBM’s Discontinuance Of H-1b Visa To Foreign Staff Hits Indian Techies",
+      "summary": "IBM’s Discontinuance Of H-1b Visa To Foreign Staff Hits Indian Techies Daily Excelsior",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbGt3RURaMGpUeEliZ205Zy16WEp3S2pxWUFIajU4dHhweVFtb2twcFhMaEs2X1MyeGNtUVVwYTd0eWVkX0p6X2daY25aRkNSU05ac1o1MmNOVXE1MEtCdXZ5OE5PWEpYRmhFWmZleXV6Q3AtWWIzZTRYX25hRDNER0hZbE96WUlkSkp6T2FPaVpRcDJVM1ItN0ZIMWI4RWdBUG9B0gGnAUFVX3lxTFA2ZHRtZjFEWmlwRmo1LWkwUVhqQ3ZrOTBCeDZ4OHZ3cnR1Sy0zTVFOenJ5U3VvVHNOb1g1Yzkzam13OS05dFc3amNrYlFsLU9uR2VoaHFFVjdQcVdsd2ZERndZcWxaTzBadUlVLVQyTWM3NkFFcTFkX3dMTXBJZGM1bWJRLTdVdHhISzN5aUxVdHFVb1AwUWdmQzlheDhBT1lNd25FZS1n?oc=5",
+      "source_name": "Daily Excelsior",
+      "published": "2026-12-03T22:30:45+00:00",
+      "categories": [
+        "H-1B"
+      ]
+    },
+    {
+      "id": "05b0d55fc668f402",
+      "title": "WR Immigration News Digest",
+      "summary": "WR Immigration News Digest WR Immigration",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MZkNFTldnYlV6UmpYMnExazVFTzIybUhIOVVPVkExOFJiTmp2WkN5T3AwYzZJcnI1TFFSOUVscHYyb3B6RW85U2RWN0lFbHNzOXlNaGN5ZG82bVhrS0h5WTJDRXFFa2V6aUE?oc=5",
+      "source_name": "WR Immigration",
+      "published": "2026-12-03T21:08:50+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "7e69eb29bf24109e",
+      "title": "WATCH: Padilla Condemns Trump Administration Rule Restricting International Students, Exchange Visitors, and Foreign Journalists",
+      "summary": "WATCH: Padilla Condemns Trump Administration Rule Restricting International Students, Exchange Visitors, and Foreign Journalists Senator Alex Padilla (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWmFjNURqVFlHRHdpRWt5V1RtWlprMHZndG0xWTZWOXFiM1FNd3NOYVByZHIzdGxtVzhWS1JoTjZaTU1JQTVTemEzdG10bDVRYm9rSW9ETzVMRHJrNkx6NG9nVkpvc1lKY29fTlg1UHloWDlSS05oWTVDa3JZSnBYQnpldGRCRXdsYmtYZHBzZHZ3MTlCa3dKaHdLWEhGUU94YWx0TTdNMkhCY2ZnWTZFN1V5S2hxbnVsdm5Rbzk3eVJzVkM3VXJhbU9XaWVqZkF5eTBubTR4cXZ1NFpQVkRoV2lYcGhqYTMyQWxZUktHeHhRWkJqTXFSaWl6RHBlM3BLamhtbTd0amtLQlBhNWc?oc=5",
+      "source_name": "Senator Alex Padilla (.gov)",
+      "published": "2026-12-03T20:33:14+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "f1c50b8584e6293b",
+      "title": "Nitish Kannan challenges Sara Gonzales on immigration rights in heated exchange",
+      "summary": "Nitish Kannan challenges Sara Gonzales on immigration rights in heated exchange The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3BDb3VvbjY4UFU3STJ6Z1ZNWlFXMFc1bURwMllTWTJKcEViaDVHeEZpbDBVQnFVZlZyYUpFSjBrT0d3VV9neXhpZkpRVExiYy1FQ0ZpaG1ISk10Ry1QTzJXcW5CN0JSeWxmamdjNi15RDQzVzVPTFZEY2JLVWJtVHpSOVFlRXhGV1BTQWtKWlFvd3FEMDR3UmVIa3FVSUpBbnBBTFlxNGo?oc=5",
+      "source_name": "The American Bazaar",
+      "published": "2026-12-03T19:56:27+00:00",
+      "categories": [
+        "H-1B"
+      ]
+    },
+    {
+      "id": "a9f76f769f693689",
+      "title": "Premium Processing Rule Clears White House Review",
+      "summary": "Premium Processing Rule Clears White House Review immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUh6NjJsTG8zSFhOdG1FMS1wb3ZnTldMU3pqVU9zTUlVMmxoQ0lnUktTNjg1Tm5PQjRJZ2dBSlUzcUZESXU3ejdlRGg0ZzhPdHVSZGhBOTR1YVJOc0R4TWgyanE0bV9tTmQ2dEJReXZiZUxHcEJTVTdjS3piQzBoNVJiR3p5QVNR?oc=5",
+      "source_name": "immigration-analytics.com",
+      "published": "2026-12-03T18:23:31+00:00",
+      "categories": [
+        "H-1B"
+      ]
+    },
+    {
+      "id": "7ca778fc76ceecfb",
+      "title": "U.S. Senate Rejects Effort to Block Fixed Stay Limits for International Students",
+      "summary": "U.S. Senate Rejects Effort to Block Fixed Stay Limits for International Students INDIA New England News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHluYk8xMUZ1YjA0LWUweTI3TEl3UnE4OTNXSVhtLXFGZzR2dTFkRXJIcW5YY3AtLVhFRGZ3LUFRcHlMRlZmcUdNNTNsSEkzcjY0eHQyS3dZdmxqazRHeE02TVpPZlVILV9FSmlXRVdsblliR1RiZEhEVDlBM3ZRR2tIX2lHX2M2US1IX0tHX2FYT056dDhTMkMwWGFSRTN0R0dseS1vWUI0dmFi?oc=5",
+      "source_name": "INDIA New England News",
+      "published": "2026-12-03T16:14:33+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "5f12b484a512b207",
+      "title": "Green Card Backlog Could Be Eliminated Under Major Immigration Bill",
+      "summary": "Green Card Backlog Could Be Eliminated Under Major Immigration Bill Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTHRrakxLckg3OTdGYlVYX0dTN1JyNC1xaDBuekthbEo5NzBkcE9mTEpFSlNxVjJzSFdIYW1sTXVEUVdQMTF4TXE4VVhlUEhPTU1pTC1JWDlJcmNMeWNRSmRmbFlZTl9OM015eVR2cElIU3hMbGYzdzNRblBScTcxbm5LVGFESHM?oc=5",
+      "source_name": "Newsweek",
+      "published": "2026-12-03T15:55:00+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
+      "id": "a2735a10c65cdc30",
+      "title": "US Senate rejects bid to permanently bar fixed-stay rule for international students",
+      "summary": "US Senate rejects bid to permanently bar fixed-stay rule for international students Social News XYZ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdUxoWEIwcWtiOEh6QkVYX3BnMy1mZnltUG55eW1Rc0Y1eW96Z1p1bndPSjdSeWhHdVo1Qmk5SXNxMWlBT19tajdXUFVSaWU2RmxMaDdWdnRSU1ItVnRrQWkzUV9BMVlMRW51RDl2OHpPQ0VsZ1R2NXRHVHNURWlPRGhkOC1zVDU2NVhpSUNUbmJNdHJXZG1lOTNLaXppeW54dVRZcVJ1Qm5SRlRGQ1l0bEMzOGhoTjBCWXVKeEp6Z9IBvwFBVV95cUxNdUxoWEIwcWtiOEh6QkVYX3BnMy1mZnltUG55eW1Rc0Y1eW96Z1p1bndPSjdSeWhHdVo1Qmk5SXNxMWlBT19tajdXUFVSaWU2RmxMaDdWdnRSU1ItVnRrQWkzUV9BMVlMRW51RDl2OHpPQ0VsZ1R2NXRHVHNURWlPRGhkOC1zVDU2NVhpSUNUbmJNdHJXZG1lOTNLaXppeW54dVRZcVJ1Qm5SRlRGQ1l0bEMzOGhoTjBCWXVKeEp6Zw?oc=5",
+      "source_name": "Social News XYZ",
+      "published": "2026-12-03T15:11:58+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "f190c8d737b0a978",
+      "title": "Senate rejects bid to overturn student visa cap",
+      "summary": "Senate rejects bid to overturn student visa cap CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3NWVmE3RUFKNjREUjZzV2dCbnY4T1BXNHFJa0Q3RGpFU0Q4ejVYN3JmQ0VDUG5fZVZ1SVNIc0VCamI5LW16YXUza3AtSFc3YnhQamxwUlpUVUtXSDh3RUVHeFVOSWFua0R4Y0VtdTNvdXkwZ2RXZWZEWHRZSm96SVJGZ0psQkotcmNoMjZ3?oc=5",
+      "source_name": "CASRAI",
+      "published": "2026-12-03T14:01:23+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "49570f5c159c9c2f",
+      "title": "US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 stud",
+      "summary": "US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 stud The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQNjZzbTVJaDNGdUs1bm8xS2xnQktYX3ozM0J2NEhwX2V2WHZKckJNb1FhQlNyenpKSkhQZHYySERGSDJMa3FwOS1CWGdYckZvRUJUc0Q3UV80VUtvSjZBNlBqUjUzaVdMTzhhYm51U0VkQ3luVVA1UUMtLVY2SEdrUUxHdnctenlxbmM3VzlTQmVWcGttaFRrM2VRQWNGQTJObUpQUUNqNlRYblJER0dlYnV5YnZINFNuaHhwY1dfd1BEVEtabzhpX2doNFNQTXV5dE93Zk1PQmxCdGhoaEg4Y0htd2dNeERBTlFJZ0VmOWlmSm9lV3RHbFlEUHRITDFQSUVWX0gzTnEybkMtQ2ViUmRTeWlBQ1FrS2ZET1MtUGU2aGFYSUI5cy1DT3BYQm9CcTNJTFQ0N3A3Y1ViTVVrNXlNS05xWm12SWJnQjI1OGFCRlhC0gHaAkFVX3lxTFBXS3ZkY2FueG4wZTVaUGN2WUlLeG5fZFRJYjJ5NUcwNWhTUHpFc0E2bHFoaURxUnpiRVRmQ3htMzB3LXFWTk1Fdml0MVNwR3lTaGJWQW1nUVJCeWo4V3Eya3pUVTFBcmo3SVd6N1pIOC1GcnVVa2hzdnlLcENLbVVXYXpPcG1sUXF3djBVRDlmbW1Kdm9pNFpvbEpMcDVrZE5iWkFMTmRid3hvTmV3bUZ1LWJPZ3NDc3lSamM1UVo1cGRGRE5TRjBpOGJRczlKV3ptZGJyLWRyWUdLaUNjWFp5d3hEZl9qYjBINE9xa2Qwc0pIeVAwUi0yc19oNlhHbWhTcVA2eTF1NkUtNkJQVUt1eVFmT3hZeVh3M2NrQmwzdm1sUmtpOTV4ZzZ4Z3c3NnNqay0waEF1b3NDemcybXpWb2Y1RHlCY3BhbG1tcEs4SWdpcWp6TUsyTHc?oc=5",
+      "source_name": "The Times of India",
+      "published": "2026-12-03T13:33:00+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "a0bc03ec32733f31",
+      "title": "Five tips for a successful US student visa interview",
+      "summary": "Five tips for a successful US student visa interview Yen News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmNKRjJCMzdMclFYaVRGbEkzb1dneUN5YXliQlZLMkJ2bzZ6U3RLZDFsWGxpRUdZYnlrR0hVS2g0d1Ita3NaQVl3N1QtVzhycEdPRXVkdmsxUGFmZkxDX1UyUnlFdUpXVy1YalZTNXY0a0FOM2RNQ2RySERWeDgtZVRFaGdFMGJ1ZWg5RU8xSW16Zw?oc=5",
+      "source_name": "Yen News",
+      "published": "2026-12-03T12:47:23+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "129c857520af6d98",
+      "title": "Sarah Gonzales calls Indian H-1B visa holders ‘whining babies,’",
+      "summary": "Sarah Gonzales calls Indian H-1B visa holders ‘whining babies,’ The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2xSNGUzV2U0NG1zYTlaZ0tRd3pveUh1RWxLRms4YVVyVDZuVkZMR2QyRDBBNWhHeW9qOWxMbUVYQTRWdGg2bEo4RGltUlUzckdiTGQxeVBlalZDenF3dGNmVVhfaXdYZkpKNU5KcWdlampkc2hjMmY2TnNQSVhfVGNOSkpFYVZOdlQzS0ZmVVp3MmtnUlpPM2hCUk5Xc2NpLWF2bEpSLWllQ21uY0xJVU9R?oc=5",
+      "source_name": "The American Bazaar",
+      "published": "2026-12-03T12:36:34+00:00",
+      "categories": [
+        "H-1B"
+      ]
+    },
+    {
+      "id": "c101873691cd6926",
+      "title": "US Embassy Issues Five Tips for Student Visa Interviews",
+      "summary": "US Embassy Issues Five Tips for Student Visa Interviews Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0NiYU1XSVZuOG4wQnJGelVoWTJHaGMtUW9XYlB0Y014MmxZU2plOC1ySkljelN5Y0RrcDFGUXRCUE8wRDZlREJ1dUN1RXhzN3U4My1tVGtYakdLN0NLc29rTWJFcm1qOWlpMmtYN0RxSF84NWJxTE5lLVdVbVY5V0dlQ1M?oc=5",
+      "source_name": "Wisevoter",
+      "published": "2026-12-03T11:59:56+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "a568eca5f20595e7",
+      "title": "IBM job cuts: How H-1B workers can protect visas, green cards by Dec 31",
+      "summary": "IBM job cuts: How H-1B workers can protect visas, green cards by Dec 31 Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbG5hZlM3VE5jallCRGxpR1NVMjY4VkhqX0p6XzJwVEdUZGdkdlpJT3ZsQXpYUWE0ZE5PYzhwVGFTNm9lTmoxOTBLVEhxb1JxLTlNZTltNV92TXVIUjFpMVFEamVNQWU3T1V5UHMyZnA0eTFmd1RqdmVqUFJESmlyaFpwNkVxZjJpc3I3OHFHUGlEN050cXo3SDVsc0RsNnFRUUZXS05CdlIybmY5SUhmak5BczJPcGFIN1dtR1NSVHBwc2pBMk5TYWZMZU1BemFB0gHWAUFVX3lxTE56NWczNW9sejZIR2JFbDJpR1dfbGtlWC1ES0JOQzc2V0s5MnFmM3JRa0psTXVVLWt3Qnp1VUVSa2UyTy1EdWxTRHkzWGxycWd5bno5Nl94QVpOMDMyOVQtWnNiS0FjN21LZDFHTWJVTlF5N3J2VFZTcEJUeldFb2QzU1pmb1pVT3o2dmp0LUVWWHE1NHJjbzZBblU1WmpvQm0wR3ZsdDdWLUVsOENreVdEbl9FeUloT2VlaWRyWGdFa2l4dHZ0dUNDTkI2M1BpcGJpbmsxSHc?oc=5",
+      "source_name": "Business Standard",
+      "published": "2026-12-03T11:23:15+00:00",
+      "categories": [
+        "H-1B",
+        "Green Card"
+      ]
+    },
+    {
+      "id": "ad307226c1921ba3",
+      "title": "Full List of 5 Tips for a Successful US Student Visa Interview",
+      "summary": "Full List of 5 Tips for a Successful US Student Visa Interview Legit News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeWdnR1NOTWRLZXo5T1ZqSW5YeUFsUi0yU0hXQ2s1NXRKdHU0TDJKWGhCZFRZQ0VyemQ5VGVwZGlCak9KQU1RaDdPdlBwYWZ1Rkc2RDMzYTVjdFNSbkc2RFRGNDVaWDRuY0hyRzRNV2ROZlhEcVduTkVkemw3N1FkZzNFS0dqbTFlaWw5X1AzNGFoZw?oc=5",
+      "source_name": "Legit News",
+      "published": "2026-12-03T11:05:45+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
+    {
+      "id": "fda5d7d090ac1e98",
+      "title": "Amazon layoffs raise H-1B visa and green card concerns for Indian employees",
+      "summary": "Amazon layoffs raise H-1B visa and green card concerns for Indian employees The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1FtdFpNdmpiOGoxN19kWW9wNkhnTkVlUWVOZWo0UUFCU3B3V2taeUV4SkFhalRtMWFTRjNITFFNRzJUNk9jQWNyM0ZmVWxwNnljSjNFVnlHdjhKY2JETERmQUo4VGNET1djQ2ZCXy1tT2ZSWm0xLXZiUHQzRDBlVXZ0NW02SHpoNmxsMG1kSUowYTdLWVJWdFdib3d6YWZBX0xyOTZEMkFjRzh1QVpTZjZHMjZuSnVYWGswZlZ1bW90WU4tMmhvTG54WUw5Vk5nLWdnNDZlZVI1bnhfZHZRSWxB0gHnAUFVX3lxTE9KZmIxRWpncmtJNld5YzZCc1U5dWZVZ1BFUkRyRHhKOWtKYlA5MnBrTzQ4YU5nYUFUX1FFYVhMY3VjX2gzUWJTUnkxNDMwZndHRERoLVlqOHpDMVlWN0VJTnZReThUTUlYb3p5M091WklZM05fb3ZBc24tR3NQQXo5aHlxdXl5T01XSkNrMzI4bWdDWk45Q2pOLVVxM244T3d5RzFhUmw2M0pIZnYyd2pncU1rM3B4RDFqOS0xOTlDR3BScHdaSnd2VFd2NV9BNWhZN0toMm9pUU5lcEhPSmE5djJ1b1ZKUQ?oc=5",
+      "source_name": "The Economic Times",
+      "published": "2026-12-03T08:37:12+00:00",
+      "categories": [
+        "H-1B",
+        "Green Card"
+      ]
+    },
+    {
+      "id": "1cb78dee3181bc98",
+      "title": "Business Immigration Monthly - November 2026",
+      "summary": "Business Immigration Monthly - November 2026 Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPenc2NXdyaHFYelhwbDVXZjNmbkpoOW90b2JPR2VvUzJkenJ3RGl6b1kzTWdCMko1STdKbElMSnRUNExUbWRqeHRkNTl1ckUxcEs1bXRTTGpyTmFXd3dBY1NBclpXVURDU2cyYzU3b2dKSVQwZXc1bW1TYi1WWTQxT3IweGhWZW1vY29DbGlybVoycTVhWDRwZkhpdzVsU0pucTZUQllURWlTTnFrLXFDZFln?oc=5",
+      "source_name": "Legal 500",
+      "published": "2026-12-03T08:24:49+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
+      "id": "1d226cde4a1f0c43",
+      "title": "US Senate rejects bid to block Trump’s four-year visa rule for foreign students",
+      "summary": "US Senate rejects bid to block Trump’s four-year visa rule for foreign students The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT1MzYnF5Y0NTaUFTTTJkLWw5S2NWOGNfN2liSnRkaXNKLTJQV0R6OS10dkk3Q2VMUXNaTDVDcTJFeVhZRFJoekhTV1hlX1lxUEhlRjJta1ZDelJEVkVKcHJ4Z1RwbWtTd1JPamJkQTV4bEVzWTFnSmVyd0RrVzZ3LU5uZ1RoZHdNbTlXMU82SEY0UnNkcXlLRC1qNWF1X3JTak1YZURhTDlhTEQ5d0NYblg5R2d3SFJxOGxia3RGaHhnbEtGdjFnRk5ORkcxOVRKUWRPU0ZvZzhyZ9IB3wFBVV95cUxNSk1GUDJGbVRUUkExaVg4VlFsUnBmTHk5dXRiSVJNTzBxY2RUWF9BdDF3eGlRclpoNmJzM2pqVnJ2d0xvVkV6YXlTbjhINFQ0cTlLc3lSUktwcFppb3NuY2t5dk4tTU5fQzY5empaUnQ1WTkxSzZQY0w0OHl1Uzd3MW5JVnRFRy1VSzdZYmhqeXloQmhPUkVHc2hldHY4dl82QnR2cHlqQWwycVVvbHFwS2tobFNnYl9LUHN4OWxEWnlJUnJYZlJ2d1FFNXVUWVVnM2lqY1dicjFpbGtEY1Nr?oc=5",
+      "source_name": "The Economic Times",
+      "published": "2026-12-03T08:03:58+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
+      ]
+    },
     {
       "id": "53dfb76622e2a2ec",
       "title": "US student visa: Senate rejects bid to scrap 4-yr cap despite court setback",
       "summary": "US student visa: Senate rejects bid to scrap 4-yr cap despite court setback Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzZLQW9FU1dHRlRENDBiUnBWdURQUFpDQWJIZHFwZHVHWkc4cXFIQk1kLU1hWlZpbmdXdUtyWVduNWV4aUx3T29tc0JrOTRrdzRNNFVtNzBfclB6RU9qbHZDTWRvWTV6VmgwMVdVMEpBUXpJblp2QTdpQnFHczRQNDBNNFZ0V25PRWJUTkQwY0MxOU9DUXNMdUt4RldHNXhEN0I5NF83bU51am9nTTIwMVZSOU1uQVlkaHRJeE1lSDdMRS1Pa1ZsX3V4Rk81VU1hWElqSlJlTdIB3AFBVV95cUxOeXZ1eHJWekJnRFNaSU1WMmFJUGVCdG1YeVJYb1RyTk4tWjRYNkE4REw3SF8tOGtpY3pIQkg3TTFERVFYbnpyRVZpVW0zOUdrdFFhUVJoRkJHS3ZIQ0ZuT1I4RmJTSFVGaHdhb0tUQmllM25fRFlIa2hZM1dVTU52c1VlRURyVGM4ZS1GN2xMTUR0YzMwMzFqR2dDbmJ2dkxnNVpNcmlFVUJiaXdocnFUMUhva0t5ZldSLWF4MlpEbm1CODE0ZjFpMnlEZUpxYTg3bW1rTm9qZl9KSmo5?oc=5",
       "source_name": "Business Standard",
-      "published": "2026-12-03T05:22:32+00:00",
+      "published": "2026-12-03T05:22:11+00:00",
       "categories": [
-        "F-1 / OPT / CPT"
+        "F-1 / OPT / CPT",
+        "H-1B"
       ]
     },
     {
@@ -58,17 +314,6 @@
       ]
     },
     {
-      "id": "113298262b55aefe",
-      "title": "US Senate rejects bid to permanently bar fixed-stay rule for international students",
-      "summary": "US Senate rejects bid to permanently bar fixed-stay rule for international students IANS LIVE",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUEdFZENvOEtzMjNOMl9pc09GMEIzckJmUGtQMkxwLXZBWWNObHkyRjRnMmxxVWwwMlVSbXByb0M2OHJpU1ZDS091Ymp5cjNUZnVjLTU5YWdoQ3BHZjJwNFQ2bWw1LWxzOE8xa2REU1RwYWFiNkZ5MGZMQWlYVHNxeXByX0dBT1hLNWQyMEdnbC05LXFSRzFjcmZ0d2JYRGM5SFgxZ0tyQkZsTi1Wd1NValp5bFZobEVJcGY4?oc=5",
-      "source_name": "IANS LIVE",
-      "published": "2026-12-03T03:10:00+00:00",
-      "categories": [
-        "F-1 / OPT / CPT"
-      ]
-    },
-    {
       "id": "562862afec303fc7",
       "title": "Trump’s four-year student visa cap faces fresh challenge as Senate rejects Democrats’ bid to reverse curbs | Hindustan Times",
       "summary": "Trump’s four-year student visa cap faces fresh challenge as Senate rejects Democrats’ bid to reverse curbs | Hindustan Times Hindustan Times",
@@ -88,17 +333,6 @@
       "published": "2026-12-03T01:23:32+00:00",
       "categories": [
         "F-1 / OPT / CPT"
-      ]
-    },
-    {
-      "id": "bb76480674a5fca3",
-      "title": "US fills all 85,000 slots allocated to 1 visa type for foreigners",
-      "summary": "US fills all 85,000 slots allocated to 1 visa type for foreigners Yen News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVhienZiZExnV3I0ZXRCVTR5SVgxQVNuQjdYVkp3eWN0S1JkLXl2ZzhDWk4tRVZTVEZKX0J1TmhjUjhzYk5qZzQzaXRGUml1VmR1WVpERFdHRzlray1wUGxsb2stQWNQZXZCMVdhSGZ0MjdDZG54ejlkRE51WlpLYk9DTnphdw?oc=5",
-      "source_name": "Yen News",
-      "published": "2026-12-03T01:21:34+00:00",
-      "categories": [
-        "H-1B"
       ]
     },
     {
@@ -124,67 +358,12 @@
       ]
     },
     {
-      "id": "73f07e119c109174",
-      "title": "Rapid-Fire Wednesdays Podcast | Proposed PERM Overhaul",
-      "summary": "Rapid-Fire Wednesdays Podcast | Proposed PERM Overhaul WR Immigration",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmNiV0VQVXlFdGNwLTZNcmhGSTEtdHFlM19mTGN3M0JrTlozNFAyal92ZHZvcm5LdGNXdEdlTl9GMlZZeVFoNTZfWjlyQnFjeFE1ajBZdkI1SGY5RFhSSW5hanRsWTZ1NkZHMzA0VXk1MzhBblJneTV6Unp0X1NNNw?oc=5",
-      "source_name": "WR Immigration",
-      "published": "2026-12-02T23:31:11+00:00",
-      "categories": [
-        "PERM"
-      ]
-    },
-    {
-      "id": "f78aee8855ef7d37",
-      "title": "SIJ Youth Remand: First Circuit Says BIA Misread Request to Pause Case",
-      "summary": "SIJ Youth Remand: First Circuit Says BIA Misread Request to Pause Case immigration-analytics.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWhPeGpoREtpVGM5dGRjckRpTkEzeDF4RGZoZmdxVXc5bmdVWWp6WnVWY0djeUlwSVp1MllXdVFEY3R3T2ZOU3kweXZHdVM4T1hHWi1HVGxDei1OMHdiZUlBc3lidV9wX29rYktKZ0liNWxqRHJZYzl5eVJFRS0xS0tMWkRtQzVjNnJVT2xhS1praXhFbjdKVS1nOTBvNDRYYVBhTm9JZGt0STJPdXg3VDdDbE5JQQ?oc=5",
-      "source_name": "immigration-analytics.com",
-      "published": "2026-12-02T22:53:46+00:00",
-      "categories": [
-        "Green Card"
-      ]
-    },
-    {
-      "id": "662aa266f0598e1c",
-      "title": "D. Mass.: Preliminary Injunction and Stay Block DHS Limits on F-1 CPT",
-      "summary": "D. Mass.: Preliminary Injunction and Stay Block DHS Limits on F-1 CPT immigration-analytics.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVZ1d2JYNGUxbWI3NXNuN2ROU19qbm4tZmdtNzBlSkltMlRCTmFONmp2WEtwaVZnODlDSkVjZ0pZdERFQlk3aTZoTGVIUDRvUlh6WG84Rkc5UGVuVFladmZORmp4UFVRNkZVMEtzYmE3MFA1ZlgybzdoTS1sUUMteGFVclh5Vm1xWEh0OXF2RmNaS1hUZjRJNGl6N2JoRkJSd2k2NWVIZEQ4azBNYjc0?oc=5",
-      "source_name": "immigration-analytics.com",
-      "published": "2026-12-02T18:54:01+00:00",
-      "categories": [
-        "F-1 / OPT / CPT"
-      ]
-    },
-    {
-      "id": "500adbf93a389547",
-      "title": "US December 2026 Visa Bulletin: What Indian professionals waiting for US green cards should know",
-      "summary": "US December 2026 Visa Bulletin: What Indian professionals waiting for US green cards should know The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcGRieVVtVmVYaXdGam5GcDRFRTRrU2N4WTNXZmdsQUpkLXlZb0pLeWtZWk1XblN1NWJhbFgwQ2Z3bVpmNGlpSDI1Z0FXQm5zZ3U2em55WFB0YndrRmZOMExIamJjVU9idFhZelBZRXIycmc2LXlZTWdleDItaXlweUlUVnA3TVQ5a2NlNEJNd2d4NXdGbnR6cUowTEtuN016aThMMWJVYTBiaG9YV0ZwWnoyM0p3b1N4dHBuUzFjbGtBU3NfOGZRbmxwMnpwLVgzUnVqd3cwRDB6ZFlaa0dsRUplcHdEWHlfSjNRVGM4SlBMaWhrM1N6QWM5NHlmdmhCYVVxVVlnc3FGTEJuZFlVMWgyUVBaOVY0V0FiMlY2LXp3YUNCQk5kOGE4amtfVmVyZ0lMc2ZQS0NfdDdXWE9tVjdDcG0yOWNreXBjZlN2MGhvZ9IBhwJBVV95cUxNRWdvLWtZb21kaEpxRl84R3FnS1NjTUNNWTBPM25OZlJGUmF6VzFmSWU5ZVNhLWwxcTZwV3hLaWFzX0Q1ZVF6ME4xd2szU25XZEhXNVZGT1FvalptRk9qNEZzaGZmTV9BbXFSZ1Ytd1VKU1hEVFNtRElMaWxCWkprNkV0QXl0aFF4elRMNHJEbGRnTVlOcmtZanZPUndYQUg5Q2ZQVHhlM1B0N2YzUXFLdEN6TWJaR0lPM00zc25ZbnRQdWhtYS1DTzVhXzF3dVlwUERTSHc2bzRJNjVRWENSbHIzcDlkc0ltUkh5eGxUd2xvbzgxcGNUVTg3S3VEbG1RbjNMOVpCaw?oc=5",
-      "source_name": "The Times of India",
-      "published": "2026-12-02T18:53:00+00:00",
-      "categories": [
-        "Green Card"
-      ]
-    },
-    {
       "id": "303774f67b41ab6b",
       "title": "Duration of Status Rule Faces Senate CRA Vote After Court Vacatur",
       "summary": "Duration of Status Rule Faces Senate CRA Vote After Court Vacatur immigration-analytics.com",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMkExYWtfV0c4WWlvbkZGVkxQQnEwdmkwMVI5M2FNeEZtQVIzVWVXekZ4N3VXNkl1bnRMcVlwS1Njdl8yOUMyRnp3WHB1N3RNU2d3NXpyNTF4VXlQOWpwZEVSOWh5TkR3Z3dQNjZtU05uWFU4ZnlPRUN6U1F3Y1NuanlHcEY5V3VGdWhkRTd3?oc=5",
       "source_name": "immigration-analytics.com",
       "published": "2026-12-02T18:33:26+00:00",
-      "categories": [
-        "F-1 / OPT / CPT"
-      ]
-    },
-    {
-      "id": "608845609f6fb280",
-      "title": "Judge Dismisses Visa Delay Suit Against Rubio",
-      "summary": "Judge Dismisses Visa Delay Suit Against Rubio Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU0RoczA0aWZyWmVMU0hkSmRVY24wUUg0a01BTlV4SzZXQ0RSUmo5bVBMTk1VbDVhQkVzR1RYbUNqR1ZPT08wekw1RUtSQ2g2bEl4QmdUcWdRVmJnQ29XWk0wYkZ3OEtYNkU5clF6c0VrRnFOa2RGUEdPNTdJcXlIbjBINDl0MzQyd0tXVg?oc=5",
-      "source_name": "Wisevoter",
-      "published": "2026-12-02T18:04:14+00:00",
       "categories": [
         "F-1 / OPT / CPT"
       ]
@@ -202,34 +381,12 @@
       ]
     },
     {
-      "id": "71e933f6bd653b46",
-      "title": "D.C. Judge Tosses Visa Delay Suit Against Rubio Despite Doubts Over Precedent",
-      "summary": "D.C. Judge Tosses Visa Delay Suit Against Rubio Despite Doubts Over Precedent Tampa Free Press",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZmNrMVg3Ymp1OW5xRFBqaG45TFhSUm5mYXVnS0FQcDBRazFtTVltUjA2NmxtZG5rUGN2SGxOT0NmVldPSXNxN2Z1OTdScUlnV0RreTJTQXNDc1JYREh3c1QxaG5Na21WWEVKanZXU3Q2bm5UR0NmamhNd2ZhX180MUtjZFZERk84cm55aTlFbW85UjJ5SmY4emNROVhPX29zRWVR?oc=5",
-      "source_name": "Tampa Free Press",
-      "published": "2026-12-02T16:21:16+00:00",
-      "categories": [
-        "F-1 / OPT / CPT"
-      ]
-    },
-    {
       "id": "a4447c2a1d7e5585",
       "title": "Preparing for 2027: An Immigration Planning Guide for Employers Sponsoring Foreign National Workers",
       "summary": "Preparing for 2027: An Immigration Planning Guide for Employers Sponsoring Foreign National Workers Reddy Neumann Brown PC",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWRXMk9lNjhLaUFMUDBVS0l0eUhnTlJFNkhjaDVFcUMya25FWWZVT3l5cFdPM1ZFendTLV9oSDdNRGxiWVNDV0NoZVVubUNDY0RlbHAydGlXYnFZZ0JpVkx3X2lBazE3Rnpjc3hMdDBCR2NjTFB4VG1XN3dsOUxTQUhqTzNJR056QXFvQVNlXzFUSzlzajlSVzZHZDdZcU83aEE0RDB4RHpBU1FXdXA4Y3A2YU9EVGRLVFZtMUJiOEY3VWVE?oc=5",
       "source_name": "Reddy Neumann Brown PC",
       "published": "2026-12-02T16:01:40+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "3ca0f92006fc8988",
-      "title": "AAO Precedent: Withdrawing an H-1B Petition Won’t Stop a Fraud Finding",
-      "summary": "AAO Precedent: Withdrawing an H-1B Petition Won’t Stop a Fraud Finding immigration-analytics.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXU5ZUlsNDV4Wkp2dS02MzB5VmNxNHphWUlvRlB5Qm9sdElxQ3V1SlRXQ3dreGZtVmEzUTlvYmxMeWp5eV9iY1ZQZU1HLXBYY1BVWlRGdWV4b280Mkx1T2JRd3hCMmpYLU5nakVWemE2YUZ6eWlaRVNTTWRXNG4yM2RuR1dCV3pZV0JnemVaLUYtbVAxaDJCeG1VcU10eS03dUxFU2dGQW1rY1E0MG9Sdg?oc=5",
-      "source_name": "immigration-analytics.com",
-      "published": "2026-12-02T14:54:14+00:00",
       "categories": [
         "H-1B"
       ]
@@ -262,9 +419,31 @@
       "summary": "H-1B visa holders: What's your Plan B if your employer pulls an IBM? Business Standard",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZXNyWEhpcU9IbmpWNzA4cGRmZTEyQ1VTX1diZXBreXVGbGUtZm1Ca29Na3hMOWlkMHBERlZJdGExcEwxYl9heXZOQ0xUZlQ4NnlYT01CMHZYZ1dzVHFfSnI1WHJRVDVrc2s4VU5zZ0d6bjdHbm12eUdXMFBVZzhCQWlIWE9HQ082X1JKSEcwMldQaFVoS1VGM0pUVHprZndseHdQRUwtMHBYbFlmUXU5bGl0NjhwdTZ3Yk03ZmFjRl81d2VISldSWmFsZEzSAdIBQVVfeXFMUDR4bEtfNTVWYngzbE5zanpnWVlXUDZVYWdqaTRaYWU4VWwxNlBRTWdBWDkwQTI4dWxmYjlIbVAzZ0VtcG1KY0VZcENnWWNIdFB1ODhZN2kxU1hvekQxeEYxd0hLXzNCeVA0ZEw0QWMtUEVGMk12M21Id0VCTm4wMEpVYWV6ZE0zbzJIZWtvcDd0Vk5BWGZyOUtzZVBVWW1XdUg1dTBHWWpKQ25UODJmMkRnVlUxeDRyOTZYZDdKaWtkTTdnT01FOUw1anhiODRZZ0VR?oc=5",
       "source_name": "Business Standard",
-      "published": "2026-12-02T11:53:30+00:00",
+      "published": "2026-12-02T11:53:18+00:00",
       "categories": [
         "H-1B"
+      ]
+    },
+    {
+      "id": "c5faa9ca73a22657",
+      "title": "Tech job layoffs in US surge 51% to 74,000 in October 2026; what H-1B workers face",
+      "summary": "Tech job layoffs in US surge 51% to 74,000 in October 2026; what H-1B workers face The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNelVqWUlPWDduaXNlMmZEV3VFd1FJQWZubTZpUGpoekh1ZU5uOWlVU0lxOS1RTm1vN3ZaX25JSTI0ekhtczJ6ZTAyTktqQV9EU0RabnJiYjktWGZTZVFhcFdyc1VxVXpySzUxbFM2WDhHd0hnUmRzaFVtZDRLVjZqV0N2VU9KaU5DMml5bXN5NjRZV00ta3VJRVpqZ09sc25MeFZUWHFTazRtNUNMRkM2RFgwX1lUQUZObTlYaldNbXpKWWp1WkN6dkloUDNaTzJGQnVmajNuaWxwUdIB3wFBVV95cUxQWDVJdTlWUEQtbXJMWGRGZUFacGVxS004LUNnUzBiLWlrZWhIODRQM2dJbnkwZk5WWXpmOEI4OXVBTFItdkFNc1NvbFVGNmxUN0I0WkpSb0FvdExTY013eEN0d0VxdWxvR21uWEFlbjFlLWVTY3NGRlFsdWNLck9KREg5ZGhTbWVRTnV4QWJ6eVpydURaLTI5cXRyNFU1N0Zaci14RksxWTFoREE3V01Jem5uT2cySk1Xb21GZ0Z5NERkcUR6a3Z3NHltZWxLRnVCNU51RkNWdzh6dFZXWDk0?oc=5",
+      "source_name": "The Economic Times",
+      "published": "2026-12-02T10:02:55+00:00",
+      "categories": [
+        "H-1B"
+      ]
+    },
+    {
+      "id": "5c682af31f2dbd9c",
+      "title": "US green card backlogs continue for Indians as December 2026 visa bulletin shows limited progress",
+      "summary": "US green card backlogs continue for Indians as December 2026 visa bulletin shows limited progress Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQekppdThIeGF4OURRaGlmbzJOa3VsQzRLY2gyU3hrMkh0emxIMkstOFZpQWxVMTVwMXY5QzhrRmRRNWEteTlIdXRzZFNDRDdzOVBvRUJUMDh1YzRZa1U3YmQyU1FXMHpxS2gzb01iNVZITHBXR0FreDBMWHl2dGJ2ZDNhQVVZTnlhbEFaMlJVSjZieENhMDYxMmNodlRDYjJrU080dnJhWXBhc3dSNmJIcEdVSjVLUWxsOVZ5a0tfdEtDYzZzVm9PdnNwb1VNMFFkdUd0akYtS1Fydnh2OFdNZEhuZElZNl9IR1HSAe8BQVVfeXFMUDI5OVd2MEpkbjhpcjU1bWtuSmVpSVlHekoyTEVBWldSLV9BdHU2M0lQX21wbEc4czhtYXg0WUQ1TmlrZUJ5clc4VGtIV2VZU0M0anpCX2xvUzdfdUhaamFIS2x1S3pwLXc5LVloTEVMV2tXMEc3a1F4Ri1xUE92aXFjZ3hVdmF5QkdLc1R6dzBnS09GeWRXUjNsbmRyckFNeTNNaVE0NzdZLUN5a2FVaHhiU093VXNZdHNpWXFoZjBVOTRPUW4tamt5VTRCYm5mZ1NhM1Nva3BMdkg3MEZ2UWVBSUtiS3VYcjdETnRSRVk?oc=5",
+      "source_name": "Moneycontrol.com",
+      "published": "2026-12-02T09:37:16+00:00",
+      "categories": [
+        "Green Card"
       ]
     },
     {
@@ -312,14 +491,14 @@
       ]
     },
     {
-      "id": "a8ad03f95e609550",
-      "title": "GU Delays Update to Off-Campus Work Rules for International Students",
-      "summary": "GU Delays Update to Off-Campus Work Rules for International Students The Hoya",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFJpVjFfXzhRUVBjRGZPOEFNS1dyMG1LbkpwbWFOS2ttY3U0d2kxTUZzMjd5dXVvS1RGUVBxeHRaZ0k5ODFEYnJGc2lpU1JoYk15a19DM2gyTVFidWxQVHZ2MjR2dFVSZEtISHU5dHNsNkZDbUVwYXAtRTZSc0lyNjBkT3JZNjFUOHVyQmdmWk92YTcza0FDZXNB?oc=5",
-      "source_name": "The Hoya",
-      "published": "2026-12-02T05:46:12+00:00",
+      "id": "4f7476991742d08f",
+      "title": "California schools slow international teacher hiring over H-1B visa fee uncertainty: What it means for Indian teachers seeking jobs in the US",
+      "summary": "California schools slow international teacher hiring over H-1B visa fee uncertainty: What it means for Indian teachers seeking jobs in the US Education Times",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPeTc1UHlHR25vRnFFS2JqVlU2OHBGNlQ3OUFzRk0zU0U4TlBXMzMzOTgyWmFPd3BqXzZ2amZsVExsYnZEWHhuc1pjV1VHS2FJc1RLdXgtczVJMHh5eWRSOFVDNEMwdHZrbFN2MFVtYmpfbEdqNTF0b0tJMl9aUFRSdW1aOVhXZENadTY2REdvc1JRTXE3TEg5akh4LXhPUUJKRjhUUzVMOUd6a29HdXJWWjBkb0dYRklyRjVFTER0TW5fVF9ud0xhT0lNcnZQM0ZOU3pKUERIZG8tLWM5aFNWdDFOdl94VGxYMkdxeldiUFdUel9NS1dMc1hrcFJLVmFUT0J5UElack9DOU4wWXVINzBfclhndEtpczZxN2huVlk1VHA2VE11ck9mVlhxVE0?oc=5",
+      "source_name": "Education Times",
+      "published": "2026-12-02T05:05:00+00:00",
       "categories": [
-        "F-1 / OPT / CPT"
+        "H-1B"
       ]
     },
     {
@@ -329,17 +508,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXJCVXZLOVdpSHR2T3hnUmU3Rm44SmVFMUJwbHJxMVp4NnVPTklFUmpyZzVwMHlnNkdONUhTQWxZRF9QVVZBVWJKVFlUeTlhenhIdTlHc1JIWWJwb2JGLVZCOVROaGVGTGhqdm1rcHlsSktMTm9Wd2ROYUw5Z1NCVDlZbm1rME0tWVE1VXpvbExlNmRxQ2hMdzlJdHJMT3lOa1RRVDIxcVREZEg1N2NXWW00MTRjV00?oc=5",
       "source_name": "Daylight San Diego",
       "published": "2026-12-02T01:57:50+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "be7b5c2fb8e5d398",
-      "title": "H-1B approvals for India’s top IT firms hit lowest level in 17 years, Infosys rises 47%",
-      "summary": "H-1B approvals for India’s top IT firms hit lowest level in 17 years, Infosys rises 47% The American Bazaar",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNDZ1UGVTSHh6VEtfYWpONTVzNDk0dWZHVDBmQWVneFA0cVR5WTBWbFhRUWhPdURKYU52ZUctdTlTSlQzREFBQkNtd2QtSEpqeGM4aHlHbWhxcmFPYlV4c3N5ZHBCMUtrdEtuNkNzVV9XZ1Q3TW1WUk9IYWtGbnRFbUUtbG1uVkxRMTQ0M2NRNjdzZUZKY2ZlRFlfTG16MlIwWTBKTVhabDlWWGNKbFVSajdyRUVuLWljZ0tia25nT1FlbTNsUkJRNVZuT00tczEwRHc?oc=5",
-      "source_name": "The American Bazaar",
-      "published": "2026-12-01T20:15:04+00:00",
       "categories": [
         "H-1B"
       ]
@@ -400,6 +568,17 @@
       ]
     },
     {
+      "id": "57dfe2d6522f483e",
+      "title": "Current I-485 Trends: Faster EADs (?), Fewer RFEs (!), and the Long Road to Final Approval (!?!?!)",
+      "summary": "Current I-485 Trends: Faster EADs (?), Fewer RFEs (!), and the Long Road to Final Approval (!?!?!) Reddy Neumann Brown PC",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVmE3Rk5XSWI5T2M2OVp0OURSUVNLX2ZMcVlDMGw4bVVXVlE3dE14TkRWbk04dnQ2QVQ2SUxBakZaMnBaSUNwNkRsUmlBd2hWbjRZLU1fZFdUNXJyS0xobmxCbm0tUVg5OHNYemNoQUY5VF80elpCRTI3QWtobDhDWVdNaldfWGlVWVBpeXNremY5WS1SUV9FRkhrQXZURGk1SVhOajkwLU9vZk0?oc=5",
+      "source_name": "Reddy Neumann Brown PC",
+      "published": "2026-12-01T15:31:33+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
       "id": "184bd321a01dc124",
       "title": "The Dignity Act Explained: What It Means for Employment-Based Immigrants and Their Families",
       "summary": "The Dignity Act Explained: What It Means for Employment-Based Immigrants and Their Families Reddy Neumann Brown PC",
@@ -445,6 +624,17 @@
       ]
     },
     {
+      "id": "5809bcb39d797180",
+      "title": "December 2026 Visa Bulletin: Flat EB Dates & Filing Rules",
+      "summary": "December 2026 Visa Bulletin: Flat EB Dates & Filing Rules IndianEagle",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3VISWpoelRGUW9hV212T1Y0OWhVak1RaDRJYTFHeWd4R2FrZklUVkVGa3o2SHZRcGxRNjZKUW5rVlVnR1NQX1BnNVVIUWRfOXRlMWYtT29pWjZGYTdsaFpBV1BKRjlGSWlHMjlCQkRxNVQtczk2ZmxvWWV6ZW1uNkY1RWI?oc=5",
+      "source_name": "IndianEagle",
+      "published": "2026-12-01T13:13:08+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
       "id": "d5eeaf57fbfbad38",
       "title": "IBM gives H-1B employees until 31 Dec. to relocate or leave with three months’ severance",
       "summary": "IBM gives H-1B employees until 31 Dec. to relocate or leave with three months’ severance HR Katha",
@@ -453,6 +643,18 @@
       "published": "2026-12-01T13:11:17+00:00",
       "categories": [
         "H-1B"
+      ]
+    },
+    {
+      "id": "1be2780c901ddbcc",
+      "title": "US Visa Bulletin December 2026: Latest Green Card priority dates for India, EB-1, EB-2, EB-3 and Family based Visas",
+      "summary": "US Visa Bulletin December 2026: Latest Green Card priority dates for India, EB-1, EB-2, EB-3 and Family based Visas Education Times",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaVBQNGNzaTFzV05QOEVndjh2Q2VaN0ZLWFJLb09XSXhMcDVWSUsxdENmUGs5Z3o2LUVSRC10ZUdCcjNJa3kteXVjLVVJNFpCYXNtVmlYXzJkTTcwUmJRZ1c1Yi1Xei1rWVltTkhIdWVSTUZZQWN4SHZtckVWRXdUaWF1M0hxczhlTkN2OEstU3RMWGhYVW9IV2lHbGN0d0FYM1haMVk2OVRPOURSbDlYSUdVWm1sWWdOMmFiTVFtOGhfX3lNWVF1c2o1OERidEtrampqZF95bU9WWUhwSzkxR1EzVUduVXVDZUl0aVdhWXQ0TExGcEt5Tm5CMEF2cjlKa1JZMWZCNU9wRTRZemc?oc=5",
+      "source_name": "Education Times",
+      "published": "2026-12-01T11:25:00+00:00",
+      "categories": [
+        "I-140",
+        "Green Card"
       ]
     },
     {
@@ -520,6 +722,17 @@
       "published": "2026-12-01T07:41:00+00:00",
       "categories": [
         "H-1B"
+      ]
+    },
+    {
+      "id": "aac9eb5eebb5ffde",
+      "title": "US visa wait times fall in Mumbai, Delhi and Chennai: What Indian applicants should know",
+      "summary": "US visa wait times fall in Mumbai, Delhi and Chennai: What Indian applicants should know The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdU5OR2RNdFJYdjA0djF4MnJvdjJZdGpOT0RSXzkzTE9ncWdFa3BKRkxHREtnaTd5Tm0yN0Z6ZDR3T1BPLWt2emtIb2pBdkRJTEdTR3NsQzg0M2VjQUpfUlFLT0xXaUo1UkhlMUtaU0YxcDlhTmd4RFdRaTRsMkFrV3hkM0FZaEZSazYzLS01TW12OTRCREwzMDFuZV8tT29JelNZQ1NJRHptYXhQb3RJaEpzSkYybXc0ODdmaVhfaWpCM0hzSnRSdnZTLU9NUjd4YVRZSkZMZzNpZ1RURGhzYVExNTlKSmpRc2Q4dzk2dUfSAfYBQVVfeXFMTnlUUUFHTmhjSWhZVjhFZ1BVQ25JYzctRE1zQ0xvRm5NeUN1OWRiNk5MTnIwVUExVWJXUHMwckwyMS1wN0E3dkxyaFpjWFA5WlVmRFBsX1pRVmN3YlpKV3B4THRPbmpRZldfVUY5bVAwX0dNTVkwVE4xeDVxeHJNTC1mQ2swQ3BYbW13T2ZIanlBQ0VzaWV0RjRtb2phbHBidFZSTm5uaC12VEoxVWdDWDN5ellHYjZOcmF6eUNuWG9zWkR2MnZBZng1X3FQWFRMMjhVZ0Fxb2lJM2NpQ3NxZWt4RXh3T2xiRjcya3JiRGxpWFp0d1p3?oc=5",
+      "source_name": "The Economic Times",
+      "published": "2026-12-01T07:06:18+00:00",
+      "categories": [
+        "F-1 / OPT / CPT"
       ]
     },
     {
@@ -622,14 +835,25 @@
       ]
     },
     {
-      "id": "96373f74352f9fd6",
-      "title": "Amnesty for illegal aliens? How about green cards for legal visa holders",
-      "summary": "Amnesty for illegal aliens? How about green cards for legal visa holders Washington Examiner",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUXQ3YzRJWWk2cUI5dU1oYzgwR0FnQ3Ztc0VoakZGaXRySTdna0RDMU9ES2tUdVpQYnhDSGExMXc3UUQ3cFRJbjVRMEdOYzQwQXludnZVSmdlRTAzU3R5S0lLQ2NPN2dxQjBoeGZCc0prMXFhNy14UjF0elF2WGFpX1ZSQ1c0SFNabTFkaWdjS29uaHF0LXFSc3hB?oc=5",
-      "source_name": "Washington Examiner",
-      "published": "2026-11-30T15:00:00+00:00",
+      "id": "31780c633526ff83",
+      "title": "US proposes tougher H-1B visa extension reviews, could reopen approved cases",
+      "summary": "US proposes tougher H-1B visa extension reviews, could reopen approved cases Nairametrics",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSHpwNFl3VDZBTnY0Nl9WbVJjWVpxZV84Q3VjX0kwV0hqVHdDN2RYbUVjVWdkcFhBYTdMVXhUY0xBenhFRWdYQklZd3YtZlVNVU4wdURpNzJaNmUwQkVXNzl1d2ttRy1OclZnZDhkdHd6bFJOMkdnaU1XVzhieC0yd1k3ekxvMkJMMXpQMWJuWTA5ZlJxQzdKeXNkV09IMklOdzBhZEg0a3d0LUxmVVp5b2p3?oc=5",
+      "source_name": "Nairametrics",
+      "published": "2026-11-30T13:29:45+00:00",
       "categories": [
-        "Green Card"
+        "H-1B"
+      ]
+    },
+    {
+      "id": "e239231c32344b22",
+      "title": "US Congressman Nick LaLota calls for lower H-1B visa cap, expanded H-2A, H-2B programmes to address labour",
+      "summary": "US Congressman Nick LaLota calls for lower H-1B visa cap, expanded H-2A, H-2B programmes to address labour The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNR2lxVzROWkZERkY5NnJJWmhua2dGRjdYRFZpVzBZdTVlazNhSHhjNms5WV95enJGZUp1UGZmZms4U0p4aG05SDBMWE9KODVSM1UtZkM4emdxakpGYmxIemYzcC0tTFE1QWxnOG1Ka1Q3eEU0YXNSWjJzZE16ZFNHcTIyTi1xSjgzaDdEUVMwRS1aSEc3eV9qX1pzSHVPbGdJSWxnR2NyYTNMdDBqaW9mdzk2dmZDR1Fzb1BuYjF0Vkx2U19oQWpYZFVmTS1DSFBveEgwR1lTTzUwdVFCbl9VeDJqenp1VjF3YUtpZWwzb3RISzhobTRrSnRnbnhad3gyR0VDTVZGbG95akd2bXpaTWgzVlhrUdIBmwJBVV95cUxQX0FDSWIzbmZLc2dIQkhVRjJ4WEdnRWgtRE53bU8ydEhPeU82OElmajhxWGRrUkJWRU5KaWZpZjFyUEdVYlhoTmwyV28wNm4wQjY4UnJRQzlTS1R1c3R6YlZWaVBBMUZPTzdJT19lLVJKcWh2R1FxM2NEbVNtOE8tVGtZT2RHYkx5RVBVb1E2V09nV1JYOG9Vcy1qaW1vYVZDdVh5dG9qMTVVZ1oyejh4RkkyMWZjVWdfNWhWSWlVWnNkdXpyY1dzenlkVE9hdE83NEduSm93MWFFV1Q3dmNYVVp1YTdrOEhSQ3lvcUhwUlVfemJMZC1la2QwZDNra0JRNDdlMnJNQklnVGdYUDhRdWtNNjU3bjBvS3lv?oc=5",
+      "source_name": "The Economic Times",
+      "published": "2026-11-30T13:05:07+00:00",
+      "categories": [
+        "H-1B"
       ]
     },
     {
@@ -666,6 +890,17 @@
       ]
     },
     {
+      "id": "98c67935b5d4ee62",
+      "title": "US Visa Bulletin December 2026: Relief for Indians in green card queues",
+      "summary": "US Visa Bulletin December 2026: Relief for Indians in green card queues Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ3ZUUVhjNXByNVRUWmpUV1ZhaUVaZnVoaWJTSGJ3OTJPRVFpRXhRb0VnQW1lTnNYM2FqWElhQWEzR2lWV2FqbVdaV2w1cUNXT19YakZQS0RWUVVBTUFGSTd4MkVqeC11Tzl4ZkY3ZXU4SnRIaTd6cWlXb1JYMzFadzByOFJlV2dUb2FLdkszd2tGT0JDWWNiWG1nbXBDcWpiajNRRTBLVldGZUIyaWM5WFg0OThqN1E2NUVNVGdVcFZlTy1sOU1icTc5SDVMTkxZaGfSAdcBQVVfeXFMT1hPbjBKcFVwaDNWTTdqNEZyM3M0R3Q3ZnFHTU4tQy1MdkhOODdIcjN2V0RxekVFSVd3cEsxYjJZa3pDQjlOSjVGYTlrSmpmUjZCRFR2VjZJY2hMeTU1QVFEcnAwYmN6Z0hNRVF5US0xS1lYNjNjMjZkRW5WcDlqZTNoSmdDYWpZYUJPUk5wcTh0eWhCanUwMl9nR18wVEFYSmFnN0RmeEJkNGJmd0ZDTnBRMkZhUThfUXZOazlHUFlBb1J3X2RxT2FUODRlRWFjNmh6THhhRkE?oc=5",
+      "source_name": "Business Standard",
+      "published": "2026-11-30T09:56:08+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
       "id": "64cde3f5a1517a17",
       "title": "US proposes stricter review of H-1B extensions; Indians could face more scrutiny: Here's why",
       "summary": "US proposes stricter review of H-1B extensions; Indians could face more scrutiny: Here's why Deccan Herald",
@@ -689,45 +924,12 @@
       ]
     },
     {
-      "id": "2e5cefd4bc6a10ca",
-      "title": "Proposed Changes to US Visa Forms Could Affect Thousands",
-      "summary": "Proposed Changes to US Visa Forms Could Affect Thousands India News Network",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOURUeXdYQUNTaVpZUTMwNlZTOU9MdzRDNDIyMmdPS1I2VzBpSnVjUWJvRjVDT2Rsbk5RaFFsTjZkXzF4d1p6YjFlNjQ3dVlGcFZ0WGVuU09PaVlobWJySkp1VV9leUE4dGxCM25sSE54N0RQeTE2c3hIV2tTeEdQZzIwbmJOcGo5S08zdWltUTZCOE5WMzB5R0FoUUlRT0U?oc=5",
-      "source_name": "India News Network",
-      "published": "2026-11-30T07:10:50+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
       "id": "fcf27ff3541c8728",
       "title": "Visa curbs hit Boeing jet talks alongside H-1B crackdown: report",
       "summary": "Visa curbs hit Boeing jet talks alongside H-1B crackdown: report TradingView",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEg4QXoyUFNSZkhlM1ZPSkhKYTBhTFJCSU5UYW93YXFvT2Frc2w5TE90ZHFQNy1kQ2Q2QzM3QXpfMUlPaFpZSnU5dzFUUnZxeERiclVMakJCc1FlZDU2eGRCZ2xnY0IwdEhHbXJJeEREeS1EWXVRWTFoeFktRnZMd1hSODRJdnQ5WWpndUliWUZyY2lJTXR0WFhId2RXQ05RMXhEbnQxSFZHb1BoRzl6SmhWWjRvMGI5dnhOLW0wdjZfUnFz?oc=5",
       "source_name": "TradingView",
       "published": "2026-11-30T07:00:00+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "001d30f95dd3f201",
-      "title": "US Congressman seeks H-1B visa cuts, expansion of temporary work visas for businesses facing shortages | Hindustan Times",
-      "summary": "US Congressman seeks H-1B visa cuts, expansion of temporary work visas for businesses facing shortages | Hindustan Times Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQd1pRb2NHY2Jadk1sb3BCaVAxUzZkUEIwbGVGdFNmSUhaeTFxYWJKU1VTTVQzWFlBa1hpLURUODd5MGlsSXloWjVmYmtxak05YjRRdFNCb2R0dXdhN0M0Z0ExRzk2Z3huNkZzZ2hvRDFWSWNWaDg5NHN0a0J0Zk8wTXRfZGFzaU1PNk1GYmdtUUZLTTl0S3BXdWVlallseGZsS3ZDZmVFcVVDQllFTUUteldfXzQ5NDhES0pUalFRcXVWbEFOdkc1NUM3UzhIQTM5SlFHb1ItQk1TZVBzRWg4azRUVUp2OVhtNTdVV2FYdHhFajRhSWRaU0dyYTNDT2NYZFHSAYcCQVVfeXFMT3RzNVFfR2g0YTUtUm50eFFLZ2hBc2ZsUDRWVC1MQ2NBTTA1ZnBUdnFIbFI2MWNtWHMtVFJITnhvTFNqYzA4TXIxMG9td3hJWU5NUFg4Qml2VzlhMzdZZnRXSXFFRlBjcEZkeHp3R2hVUDhEeUpuMUdEWm9jZDBhRjZPVUlfdi1ybWlOZ0FCUG5ZTnI0Uk0xNllueHJIQTB2MUtRZHlEdjNxVm1GZTVUdGtCZlpQS2VoRU9RUlZfOVRPLTU5OUlkdUxVcVdySndPZElVMGhrb1FwdzFSMEVjT2JJMnpvVENtRXlQX3dNY1BQSWFscGxyZEs0a3lEUWxfd2V5ZWltcFE?oc=5",
-      "source_name": "Hindustan Times",
-      "published": "2026-11-30T06:09:29+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "a73a4f722516c314",
-      "title": "Infosys, KPMG and Texas Instruments see higher new H-1B approvals in FY26",
-      "summary": "Infosys, KPMG and Texas Instruments see higher new H-1B approvals in FY26 People Matters - HR News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcV9UTDNFR25TbG1fRFI1WVlRdHpkUERySk5vVHhfQS1WRlpqbC1YdUMxWml5SmpldWlRRTNKMVhrUHlQNVBSNkR4MXRMemc2WDU1VHUxZkhwbzY4cXBuZmhWZFI3ZE54X0N3YmFOM1JxcWJVZ0RlMzRBMnpMbGlaWHBKdU9QOE0tZUtCSEJvN2ZSNDBESmEwWW5MMXJHNDVMTFAzSFc5MFg2VzM1MVpheEc2bVlSZ3hCWlFpY243RlpSeE1SVHc?oc=5",
-      "source_name": "People Matters - HR News",
-      "published": "2026-11-30T03:59:44+00:00",
       "categories": [
         "H-1B"
       ]
@@ -766,17 +968,6 @@
       ]
     },
     {
-      "id": "2769cec446a5fad3",
-      "title": "IT giants' H-1B approvals hit 17-year low, Infosys bucks trend",
-      "summary": "IT giants' H-1B approvals hit 17-year low, Infosys bucks trend Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNczZOczFNblFicGlBNWt2QzlXMEs4anZmTHlPTGtVWjhmaVNNWl96Vk1JdGRGTXVxTnBXR0Z6OHdpTHRqd1BKcW95RWx1cWlZXzhqRXdnWExDeEs5VlRmWUNFejVUQUdhM1FTTHpFZlAwQ1JXUnZ1OWZ5UFZ5NExab2dIRzlKS09DU0Nna0tIYTdreWRuZWhIaWZHYUZlUFJvN1HSAacBQVVfeXFMTlJDTlBDRmFmXzVacm44MEJaellDdE1yRHBxcjVKaGppVUtXRHdVOHpCa0EzalozaUlXbk1DQ0FYdkMtWGpsYWUzX25XUWpTLW1OdlM4TldDeldmOG9FaHlKX205dVdPMGg0UnJqaFZZWjBWSFpZSVNRakplbkcxY1ZTSGs1VkFKQk1RR2htWHVuM2hxSFNwc0R2SV8zUnlpZXdsNzVLamM?oc=5",
-      "source_name": "Livemint",
-      "published": "2026-11-30T00:30:44+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
       "id": "8671d64720984a5f",
       "title": "US Lawmakers Advance Competing H-1B Visa Reforms",
       "summary": "US Lawmakers Advance Competing H-1B Visa Reforms Demokratis.co.id",
@@ -794,6 +985,17 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tZFNhM1BHWHNJRnJETUpaZ0lSbmIxUDZTYUpzb0RpeGVrRjNpN1JkNzFyVnQxdDR4UW8yRzBCZmJpbXhYZ0lfX3Y4M1ZxaE83d1NCQ3ZqVHZuVFE?oc=5",
       "source_name": "bsinews.id",
       "published": "2026-11-29T23:56:00+00:00",
+      "categories": [
+        "H-1B"
+      ]
+    },
+    {
+      "id": "5965d4642cd9f63f",
+      "title": "US Lawmakers Advance Competing H-1B Visa Reform Plans",
+      "summary": "US Lawmakers Advance Competing H-1B Visa Reform Plans Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QVE9zWjBhSXFzZ0hqNDByN005Snc5MFF5emxBYXlqVGxhbG1ZM0VvYVo3MjRwU2VWTUNRd3pnZWV2QzlXMmxqWHVRenl1VFU1OElsenVrTl9rQ2JR?oc=5",
+      "source_name": "Peradaban.id",
+      "published": "2026-11-29T23:50:00+00:00",
       "categories": [
         "H-1B"
       ]
@@ -821,17 +1023,6 @@
       ]
     },
     {
-      "id": "c714cd640d45fcba",
-      "title": "Thakur highlights abuse of US H-1B visa programme",
-      "summary": "Thakur highlights abuse of US H-1B visa programme The Goan",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTNnTGJicGg4MGxMay0yeVNUWHZLYVJ0V21iVnRCTXZFVDBWUEFuM1Y0Z3g1ZGRYb2V2WkxUR1plYk9iVDgwNTU0c2JDV19XNk9scTBacnhYNkppWnFpQjlBa0lfUHhxVE1XN1VMNkFDR2lkbXVVaDFhM2x6NExKYzFxS0JENkFKRlh3UmlrZWMxc2diWnZKUXdhVlBQUQ?oc=5",
-      "source_name": "The Goan",
-      "published": "2026-11-29T19:15:57+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
       "id": "cd40145d65c833e3",
       "title": "Labor Department Proposes New Foreign Worker Rules, Seeks Input",
       "summary": "Labor Department Proposes New Foreign Worker Rules, Seeks Input Legis1",
@@ -840,28 +1031,6 @@
       "published": "2026-11-29T15:14:15+00:00",
       "categories": [
         "PERM"
-      ]
-    },
-    {
-      "id": "79850018c26c72bc",
-      "title": "Indian Students & Professionals Alert! December–January 26-27 to See Big Study, Work Visa Rule Changes: Check Country-Wise List",
-      "summary": "Indian Students & Professionals Alert! December–January 26-27 to See Big Study, Work Visa Rule Changes: Check Country-Wise List Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNY1RjTlBtbmw1cmtuRWNDUEpIaDZLSDBlTW9halA3RThqeUt4QV9oV0ZLbm1GTlJiek02Tjl0Yk4yYWxhTGZWUFhkR3VvMGxvTUZhSE9hS1ZuZVo1UDZmQnlTNVkxQkF6aUlLdlRZb21Pc2ZhTWxyUnA2QXlLTTZkVkU0WDdFMmh5YnhaYUxCYmM4b3g5ckphMk5pdnJwNTJITzh1cHFscUpXaFRZUldZM1VXVVA3WlE1aG51VVhKX2Y0TlRJdzh5bkYwZ29RYlpGR2FBSUxIZWhzMDFDNE13b0VjNGpDb0ZNdG9CdDQ4V0cxTXR5YVFRdVVIc004TU1iaHF3bldDT1JYeVJPLTBZ0gGWAkFVX3lxTE9DUTJSc3RtM2FCSVcxS3hfS3g2UTEwa1hmUDZxekZfQ3ZucE5iT1ZGWEYydVhhYUJ4MkQ2MGp1THQ2R2hjZkVUc2c4MUw4R3BlWTZocU1xeDAyd2NqQ3BUT2htSEN0alQ0elBQWU5xZER2SnF5WFV0OUZGWHZ2cGVsQU1CdDE0ZjM3eVJkTG9QM2t6eklPTGlGdk5EUUQ2VVJwU1VLZlF6dXNyMTBsYmlKTmZ0SjhvR1NHRU41WjJFeXBkMmF2Nkh6SzlmTjc3YXhEY1k1MUlNRUx2cllDUHQwQ1ExczBnQ3FkQkpvNnhnYjFPaWlpck1JaHJpeHV2ODl1OUZXRHdpRGhVbXdWQWltWm54VDhn?oc=5",
-      "source_name": "Jagran Josh",
-      "published": "2026-11-29T13:59:26+00:00",
-      "categories": [
-        "F-1 / OPT / CPT"
-      ]
-    },
-    {
-      "id": "a68827f534124653",
-      "title": "US Lawmakers Split Over H-1B Visa Reform Proposals",
-      "summary": "US Lawmakers Split Over H-1B Visa Reform Proposals bsinews.id",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xMUNjWEFDY0hSU0ZpcXp2OTdqSFoybFhFaVRSaGItN1VacS1HYUJlaVQ4Nkh5VHJRWUhGYWdEUDUxNVZwRXU1aUhTc1BmR1N3bGlOeDVTTVI5dkE?oc=5",
-      "source_name": "bsinews.id",
-      "published": "2026-11-29T13:16:57+00:00",
-      "categories": [
-        "H-1B"
       ]
     },
     {
@@ -909,57 +1078,12 @@
       ]
     },
     {
-      "id": "6564bc6d4a609dea",
-      "title": "US lawmakers differ on H-1B changes",
-      "summary": "US lawmakers differ on H-1B changes Telangana Today",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocUR2Mkoxc05EX0Rwa2hBSDYxUVczd09neDJyZ2RveTZnbGJDQVVNcmNMelNuaGpScHZtREstU095OFd0TkZ6LVlUU2VWclRKSk5Xem1RMkttYUpDYzNCQTRiN3ZWMlY5Q3hsbVlrQQ?oc=5",
-      "source_name": "Telangana Today",
-      "published": "2026-11-29T04:53:25+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "320abcf1c11b02c0",
-      "title": "IBM ends H-1B Visa, Green Card sponsorship for most consulting roles; employees asked to relocate or exit",
-      "summary": "IBM ends H-1B Visa, Green Card sponsorship for most consulting roles; employees asked to relocate or exit indica News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeDRfQUdlaU9qdjRlLVRMdHdacXVITF9wd21tdi1SVFFQbkVHMmVoczlsUGR0aTViM3NiUXg5ZE9ITG1xVkJiMzRZODJWc2dlMGxKTTJvWU1SMFp6bThOUHI5TDNoZ05tZlAxV2I4ckpwcmhWdlI5NWVkRlVLR29IRkpNVVdmdy1QbU54M1VFUmZCWGE5aUg0RG8xYTBMbGdvbEpEUjk1WmhrTGN1SWRkekdDQXlIdlpQSWlYMl9oVG15b1l0anc?oc=5",
-      "source_name": "indica News",
-      "published": "2026-11-28T22:20:15+00:00",
-      "categories": [
-        "H-1B",
-        "Green Card"
-      ]
-    },
-    {
       "id": "0d53169bbeb4fcbb",
       "title": "H-1B visa program faces an uphill battle in the next Congress",
       "summary": "H-1B visa program faces an uphill battle in the next Congress The American Bazaar",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDJJS2FLZ2JfUEV4U2VYSDU2U3NoRVBNZzVUU2hoQndpUVJLOTEyanoyQ0pKQUpLQ2Z4VFVfRWFYNnBwdjByUjVSc3M4UEtJbzBabUtuSDRCanU1N0tyZkdEb3dVWlhfd0gzN3g5OFNpZnFrdEVqM2MyN04zQWVwWW1kZDZzaFJIejUxcU9KcnZDU01GU2NmRU5jU0hZbDZ4UDFVWG54RQ?oc=5",
       "source_name": "The American Bazaar",
       "published": "2026-11-28T20:24:15+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "e4dab3046a8c86c1",
-      "title": "Infosys H-1B Approvals Jump Eightfold as Texas Weighs Reversing Visa Curbs",
-      "summary": "Infosys H-1B Approvals Jump Eightfold as Texas Weighs Reversing Visa Curbs BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yRDlOVzE1anlBWFoxRk9CVHNmbVJMemU0VW9jQWlxRG4tNFh3eU5LNmdLa1lXY1c2d29oX3REZVdNbWdoOFhDbTR4QjN6TXozTmVBOWNDYnVPb3Zqa20yeHU4cDFPa21Va1ZiVVhOOTFjbDBibEE?oc=5",
-      "source_name": "BigGo Finance",
-      "published": "2026-11-28T19:05:00+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "4bf40175045ef505",
-      "title": "Infosys Sees Eightfold Jump In US H-1B Approvals To 2,088",
-      "summary": "Infosys Sees Eightfold Jump In US H-1B Approvals To 2,088 TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRThXWE13Qmd1cjhZTmhWNkJmWGFxVlJrWjUyb3o4amZtQ2pOU2F4UDJESThTOGtJU05Hc1EzQXpJQTdTSS1JWjFDeHh6UzJDUGt1WWxRMzdvSEw3YVEwa0lJZnhJVEd1WWR2UzZoUHE2cy1vQWJMWFVXZk5kRU1UTVFRUm5yYUVNdWlmRjl1a1d4cWV0WUNGN1lWbUhweVpvSlVYZUJQa21uWnpDR0tJZHZDV1k?oc=5",
-      "source_name": "TradingView",
-      "published": "2026-11-28T15:01:10+00:00",
       "categories": [
         "H-1B"
       ]
@@ -976,29 +1100,6 @@
       ]
     },
     {
-      "id": "aeca6a2380183bca",
-      "title": "H-1B Approvals Surge Eightfold at Major Texas Tech Employer: Report",
-      "summary": "H-1B Approvals Surge Eightfold at Major Texas Tech Employer: Report Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUEhPVHVlbHhHQXE2eFZwcE9vblJ0NTFJaTV3aVR2RC1HM3htWlJhbml4TmZINXZtVERpYkNmUi12NHlIX05aWTdlSDV1N05SSENjSm5hQk1sUXVpVzVkeUMzUG9PU1VnbnhCVnRuNWxvNGhDMUJEZHlMNFA0YTVjdmVtV1Zjb0dvbnlRbVNfM0FwRFRSUXU5N2xxdXU0OWZMRlE?oc=5",
-      "source_name": "Newsweek",
-      "published": "2026-11-27T16:45:00+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "64223e0674dc68a0",
-      "title": "IBM Ends Visa and Green Card Sponsorship for Most Consulting Roles, Leaving H-1B Workers a Stark Choice",
-      "summary": "IBM Ends Visa and Green Card Sponsorship for Most Consulting Roles, Leaving H-1B Workers a Stark Choice BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1R3dPZk9vQkpQeFl5T1ZGM19XTkJlQXc5UnhGUzhvWFo0b0lSSmdQN2tHX3hPYWp3VzExd0VnTmoxMkthcjBlcjhzMDFSel9IWGViSy05cFhTb0hPVXotYUJzMmJlUElNMkhGc1JVRmR1R3BzdFE?oc=5",
-      "source_name": "BigGo Finance",
-      "published": "2026-11-27T15:35:00+00:00",
-      "categories": [
-        "H-1B",
-        "Green Card"
-      ]
-    },
-    {
       "id": "b17bbe7617867d36",
       "title": "Scott Colom Targets H-1B Visas After Mississippi Senate Win",
       "summary": "Scott Colom Targets H-1B Visas After Mississippi Senate Win Newsweek",
@@ -1010,24 +1111,14 @@
       ]
     },
     {
-      "id": "a1e186a4ec6af937",
-      "title": "Infosys sees nearly eightfold jump in new H-1B visa approvals in US",
-      "summary": "Infosys sees nearly eightfold jump in new H-1B visa approvals in US Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVFURXpQQ2s5TC1tWUZnUDJiaUtSU3BmelpWd2Z3eENNLUlUUElCbGI1UnNDc0Ita3d1LUFvejBRaXJNR1drZW51NkJ0bjdiZ0xBSlRITEpzV0RLOVlTckdxT0VPQ1kxMGRnX1VMX0l0NURhdk1wR1BweHM4VkdIbFZfQndzUnlQaERYVF9qUG5wQkloRzJtaVlvcTFaUlVaU2tCNlBDdF9KNnBnc1licUFVVdIBuAFBVV95cUxOeUM3RHZPdHVZalR6T2RRZFR4ZFBqcXc0LS1TQjNhcU5qSTVKMVlOSVZ6X3B3cmlNTGxYbm5wV0tyM0tBSjNhVFV4NURReXczRzFianowQ09zLWNWNmNqOWx0UmFDSjVfMV9ZSzVBTGR1MEdjX2lhQ1hoTlJiYWJudUw4LXpPYjROR194dUVNQkMwQUhfTlUycjFxU1ZxSWxsSkluQWdKXzVtcGhzc0lyV2pLWExxYW15?oc=5",
-      "source_name": "Firstpost",
-      "published": "2026-11-27T09:17:08+00:00",
+      "id": "a8c8df7bd54f148c",
+      "title": "IBM gives H1-B visa, green card holders 3 weeks to exit US or leave company",
+      "summary": "IBM gives H1-B visa, green card holders 3 weeks to exit US or leave company Scroll.in",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnFyZGc3cm9vVzlyd2pXU0R5dE9LYW1VN2RQZTVzNnBpc3dRSEE1V2hJLW5SSWlkU3RvT09TS1YxVlp1SS0ydUw4NlZPeWoyWkQ4UXRKd2V5ek5CQ2liVTEzVktvM05hSlhLUDAtYkVLS2NJUUM1aEI4eU85N0Z1VlFiVHcxcElXYk9BOGRtUnZKQ3RzOFFzc1V6WEl3V19kVksxV0FkUWFkWlXSAbABQVVfeXFMUGVWUkI0RE1oOVFSNGsxQmtnYWF6YmtvZ01mdWE4YzEzSm5NRmlObUdaNkk3ZkVhclY0dzZWOW1ON1RXU2U1Q0RHbGRxb09pdGNleUdmMjZGajZkOEUtVTZDZzgzd1F5ZzRTQ2t5bndXUEZLQVVSQ1R0Z01QVnFmWTJIX05pVTMtSnBlY3hyQ2tRSkxaSlM5UGh4ODJqa1lqM1FMZ0tyRm9uaUJ1YW8zdks?oc=5",
+      "source_name": "Scroll.in",
+      "published": "2026-11-27T02:54:00+00:00",
       "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "ba05e9c76f9b6d78",
-      "title": "H-1B Visa Appointment Delays: GAO Staffing Data Back Khanna’s Warning",
-      "summary": "H-1B Visa Appointment Delays: GAO Staffing Data Back Khanna’s Warning immigration-analytics.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeXY3TWtPTW9IUGEwR25aZ003dEhVY0daWm1SckVfS2RvV1hkMXlUZUpmbjRtMkctVnJIZFNUbzJWeDZKVHVUb2FqWEtwSktqTEdFYzdzNm5tT0FvckJiMGt0QVk4VGVKMloxTmN6LUEyeldYYU1yVlU0T3dwSE1qbDBFdkVpcWdSOVpVLWF3?oc=5",
-      "source_name": "immigration-analytics.com",
-      "published": "2026-11-27T03:41:06+00:00",
-      "categories": [
+        "Green Card",
         "H-1B"
       ]
     },
@@ -1054,26 +1145,14 @@
       ]
     },
     {
-      "id": "ac125f1289eacab5",
-      "title": "US green card process for Indians may tighten with stricter PERM record rules",
-      "summary": "US green card process for Indians may tighten with stricter PERM record rules FlipItMoney",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOTI0NG1XVHRVVVNyNFZ4dmx5SFl2TEFwT0dZM01tcjRRRWg5cjF5Ri1ncDh5VnVvNy0yVkxqc3RvUV95Sk1rNnVleU00Ni1DVGd0U2FmWW5WUlJNano0SmRMTU1acnN3QnMzdFl0X2JScmltaVY2RVF2elhpNkRBMm9FejRSS04zYzA4TmMzdDVPUkRWQTUwbWNtdUNXRjhjTVNfQWZuRQ?oc=5",
-      "source_name": "FlipItMoney",
-      "published": "2026-11-26T07:54:43+00:00",
+      "id": "fcaea21b314f3689",
+      "title": "IBM gives H-1B holders, other green card hopefuls 3 weeks to relocate from US or leave company; December 3",
+      "summary": "IBM gives H-1B holders, other green card hopefuls 3 weeks to relocate from US or leave company; December 3 The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWW5BcUd3T0NqVmliX2tXSU1rVFFOSmdOeXEwUnliRExkTUdMY29CVzZaWUlCWE5JaHM5NmVUSmlxSEVBdTY3dmh0VU5FNFpkZ0tkUi1iOV9ZN0pwUUFOSjRYUEdrYUMyT1BfZHFGTVV4dUxtdHV3LTY4VGVIOFFFckxGb0cwZDR5OEdrd3ppUHc5SXZFbG1BVVU1M0hJZGxTRlIwSm5LT0JYa1g5bGVocFFmcmNablF0WkNuX0NuMDlWRnNtbnlZZ2lYR3pWRHUybWJZZ0V5VjFKUmR1Q0szeVloNzIzdWNxT293TExxTEZrcXZjc0N5dUJ30gH_AUFVX3lxTE41NkxualFfSWxJZHZxdFFhdDI1S1BFa2FhUE1pMVE5dXpVcGpJeXRHMi1lUE5oc3pHRGExZ0RtekVscGl6ZEgzdVlVZ3pLVFgwOGxmUlhnaDNNeXJLSEtwSk5hZ0F5NXp3cmxzUzgtYTRrSzNZNkhXcUZOc0dYNFVCV1p0cnAtWGJRWUNOR2l1MjRsS2RFek9La3Uya000d1NhTW9LSGNpeW0xTFNRRlE3WTJ5bmxhMjdzQnl6a2ppSlM0eDV3d3ZhSGQ4UTRVZjIyN0x2X0dhQ21hcG15MFJlRkNrMk9tMjF1eEpTLUVyenVEbUpwM2JJWTZ6T3U2QQ?oc=5",
+      "source_name": "The Economic Times",
+      "published": "2026-11-26T06:35:29+00:00",
       "categories": [
-        "PERM",
-        "Green Card"
-      ]
-    },
-    {
-      "id": "40598597a904586b",
-      "title": "US green card process may get tougher for Indian workers as Labor Department releases revised PERM form a",
-      "summary": "US green card process may get tougher for Indian workers as Labor Department releases revised PERM form a The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPZjgxM2loNWZBVU9haHJCTFlhU1lMeGJRbE93Z1h4SktyZUdTN0pTeDBHY0VnaHpqTWVVVHpQM0pZOEFsQU5QcTVkUWFhc3lxZEVhNTRWNHhnMEJaVjhaUW9sT0U2Y09RYVlxVHJjMS1ZcURZY01uWEtWT09RQ3JrNHd0ZzhBeVo4dWc3dTlPUUZsbzdrbDZhaGdKUUl6X1FFTUlpVGJqQkVHeGx2ZVlzMmpqR2VoM0VKMzl0ZlBMSU8xVWhwTkZXVnNOc0VYNlRoN2d1RGYwZVgtYmI2VWVEOHRGdVB1ZDZVYWJiSkxaeE5aWXlMcWwta01zV0dqTml2a3FzZTJmYmE2QXNjWngtci15TmtXM1RseHhXdXdKb0dtRElGMVNDVHFLdHp2NTZ0OEZPanNLamdJQlFKbHBzRk5CNVFLalNwX0NIVWtnd0lIRkpzcUdKRnZvdWxoSGJpalM4clVlR1rSAe4CQVVfeXFMUEV6V1BtS25jZWNNaldndF95c3d3N3RqUVFRa3B3RjhGY3diNXZwYW80bHk2eFhqX2tTUVVlZ1FPM2NpOGc5eWlpdU96QXdqLTJGVUtEdkpxdXFCdjJHR0JjZ0JlMFdJY09UYkZxSGFrdUtldWhFMUhBZGp2LVRBOGtaUmpwSlNTMnVybzBxM3luRkR4RkpsUE4zOG5SdENydzdNTDVNM2t2SF9KUWptVXlEaldSMVJGTTBwT0RFUzFPTXBEWHdfVHUwUURYYUtNSU5FdFRJZkY2SG9RVlY5R0xUbTVILVg5eHRqdzlEaTBoNWwwOUFIZzZyNzRENFI5eE0zVWJkYzF1NHRleGV6NzJUejNmbmJ2SlFrdUstbHlOWlpTWWVlNk5hTWV2c1VVanVxZkxaRlVnVlFpUXlHZ2NOSVllOGwxeFVHdl91U0hsLWRkYkRBUFZ0dHY3TEU4Wi1aTDh1T1I2dlhUSHBB?oc=5",
-      "source_name": "The Times of India",
-      "published": "2026-11-26T06:43:00+00:00",
-      "categories": [
-        "PERM",
+        "H-1B",
         "Green Card"
       ]
     },
@@ -1086,19 +1165,6 @@
       "published": "2026-11-24T08:00:00+00:00",
       "categories": [
         "Green Card"
-      ]
-    },
-    {
-      "id": "707c0888ada3e2bb",
-      "title": "CrowdStrike Buys Zscaler: What It Means for H-1B and Green Card Cases",
-      "summary": "CrowdStrike Buys Zscaler: What It Means for H-1B and Green Card Cases immigration-analytics.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wR0FDR2cxdl9vRklOcU5WRkp2U3ZjU3c5bW1uUWFLSlY0djlXMEJWandrMkNlZzhBVmFwZUNiUHJTYlVRTXA4c0ZzcHFsc3NsbFFnaDh6ODE3RHNLWG82SjFoNHFVREtWMzBkN0NsZVREM3Q2b1JkZ2RB?oc=5",
-      "source_name": "immigration-analytics.com",
-      "published": "2026-11-23T19:49:26+00:00",
-      "categories": [
-        "H-1B",
-        "Green Card",
-        "PERM"
       ]
     },
     {
@@ -1137,6 +1203,31 @@
       ]
     },
     {
+      "id": "707c0888ada3e2bb",
+      "title": "CrowdStrike Buys Zscaler: What It Means for H-1B and Green Card Cases",
+      "summary": "CrowdStrike Buys Zscaler: What It Means for H-1B and Green Card Cases immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wR0FDR2cxdl9vRklOcU5WRkp2U3ZjU3c5bW1uUWFLSlY0djlXMEJWandrMkNlZzhBVmFwZUNiUHJTYlVRTXA4c0ZzcHFsc3NsbFFnaDh6ODE3RHNLWG82SjFoNHFVREtWMzBkN0NsZVREM3Q2b1JkZ2RB?oc=5",
+      "source_name": "immigration-analytics.com",
+      "published": "2026-11-23T08:00:00+00:00",
+      "categories": [
+        "H-1B",
+        "Green Card",
+        "PERM"
+      ]
+    },
+    {
+      "id": "7a331be8495e853d",
+      "title": "Labor Department Proposes Sweeping Changes To PERM Green Card Process",
+      "summary": "Labor Department Proposes Sweeping Changes To PERM Green Card Process Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWVFBc21UbnN6WXc3U3ZyY2Focmt4aVhtQkZOckFyRi1JdVFqaTQ4cDJhYkhENXM2Nm1JTjREWnlkQTM0TW41a1NPa3FTSm4xVU5MSncxcWdpY3gxZ1BKZkVHaUJueWFwMWJFSTRtT1o3Z2M4alpiV3AwUHdQcnA0TkJkcC1HTXQzQWsxT0VFZnUtSVNtZzNFRkdmZmMzcXdPLVZBSmpZS2plM1RZZ0tuY1NBMGExa3UzTUVHWnFTVFpZelk2VTRHYUdtc0I5QQ?oc=5",
+      "source_name": "Legal 500",
+      "published": "2026-11-22T08:00:00+00:00",
+      "categories": [
+        "PERM",
+        "Green Card"
+      ]
+    },
+    {
       "id": "dfa34f8de230af3b",
       "title": "DHS Adds Immigration Rule to Agenda That Stops H-1B Spouses from Working",
       "summary": "DHS Adds Immigration Rule to Agenda That Stops H-1B Spouses from Working Cato Institute",
@@ -1160,22 +1251,23 @@
       ]
     },
     {
+      "id": "b21f7c3f8182978e",
+      "title": "H-1B Workers Leaving U.S.: The Rules That Decide What They Keep",
+      "summary": "H-1B Workers Leaving U.S.: The Rules That Decide What They Keep immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4N1RNTHpNNDdjblh3MXZrLWRSS1VyTDBDZFBRRDFpeTRKeElGcW50MDdyRHNYV2d0QVZkUmhGSDZNLWExc1JhYnF6aEZRSVdMdVFzTnc2b0ExZ01QT3ZPZGV0cExtSkI3U2VGV1dta3RraDU5Ukxvaw?oc=5",
+      "source_name": "immigration-analytics.com",
+      "published": "2026-11-21T08:00:00+00:00",
+      "categories": [
+        "H-1B",
+        "PERM"
+      ]
+    },
+    {
       "id": "937fdaf9d280e707",
       "title": "H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs",
       "summary": "H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRm9XeVRwWXJ0ZzVzNmw3eklTY05RMWVLdFJ0U0RJb3lCSk14VDhVaFRKbGJlNDFuemRqRFJ4YnZ1WHl3MHM5YVNtaUJHYWxWTnVGOE85cUxKX1MtRnBIWWNuMjVFQkd1MXRZNjViclQ3VHN1bmF2Wl9Sd3ZLZVhjc1E5RzQ4M3ZmcHk3MTMyY3lGU05IMFp5Ny1hbWFvZjhNM3hzQVZqUV9jeVN3MVFaNG40SkU?oc=5",
       "source_name": "Bloomberg.com",
-      "published": "2026-11-20T08:00:00+00:00",
-      "categories": [
-        "H-1B"
-      ]
-    },
-    {
-      "id": "e9128046f5afa010",
-      "title": "Texas Gov-elect Gina Hinojosa vows to rescind Abbott's H-1B visa restrictions despite admitting program abuse",
-      "summary": "Texas Gov-elect Gina Hinojosa vows to rescind Abbott's H-1B visa restrictions despite admitting program abuse Fox News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYjJJa0s3bWhuVm1ZeTlqdi1GdUc2MFNvemQ3XzRwcHBVSUs1MnBBcEZld0IxaXVqR1pNa0kyVDJRb2lPSXpXbXpVUVQ0WXd4RGdoLWFfTmc3SlZUQWs2ejhHNGgzaUlRbXdpSjBQbjJ2MzRUZDhENE9HTnFtR1NjUXIteUtHZDJFVnFsNkdJNzhIU1RSZ2d6eFk4TWxmOW0yUkthcUdRdkRZSXFLMWpWNlVoUWRMVGo0V1pGUjFLZ0RuS1l0ZFJ6ZEUwZjNZdzRtSVRR0gHYAUFVX3lxTFA1aUF4NWRqNkM3SVNmbDBsNUFyZ293QjJpV3QwQkcxVF9QNnZVUFBLc0tJcUtZZ3ZGc04ybFJxbkZRNlRCSExLT0dob2R3RVZmQ09nQlVVWk1sVmFhLUhOLWRaczJLSmJjTTZwc2N2N09JLXN5SEVueW9XVkFJODNCMVZFQUd0MU16Xy1SU0tFbWdjckptRk5CaEhWcFdlaUxQSFRuZmYtM3pKa213OWRFdy1HYXh1UVdTb1haTmZlYTdtRjlHX2UwelFtZUVXbW5MWnhTU2YxdA?oc=5",
-      "source_name": "Fox News",
       "published": "2026-11-20T08:00:00+00:00",
       "categories": [
         "H-1B"
@@ -1195,14 +1287,14 @@
       ]
     },
     {
-      "id": "02cbd1ed42e00d0b",
-      "title": "Texas H-1B Visa Holders Handed Boost as Hinojosa Vows Policy U-Turn",
-      "summary": "Texas H-1B Visa Holders Handed Boost as Hinojosa Vows Policy U-Turn Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSW1lRXdKSTFUbDFnMEFDWkcwWk40VlJfM2JNYnJCd0dXeDBXTG5xYXlncVdTbERDcFlLc1FNS0ZhU1FiME91bGN2Z1E1eFQ1NXdXNF9kRnNyWEgtU3pJRGVyelg1SHAwVVdYN2YzWVA1UU54YTBEMVRQUmFFZVp0RGYzTjFvNGpzT0hTam5ueUFCYmVFdG9VYlpGRG5kNE96Yk1B?oc=5",
+      "id": "ec6d3514d5c153e8",
+      "title": "Green Card Overhaul Raises Alarm for Hospitals Recruiting Foreign Nurses",
+      "summary": "Green Card Overhaul Raises Alarm for Hospitals Recruiting Foreign Nurses Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRmJCVlZUWTRXekppS2pscE5EY0ZGR0Y5dDZodkVKd0FzWmlLYm90YmRCWVhaN0sxYUVNRnBqU1JXYXk1WFppMk5zU0c0a2l0LWlBcHFKS3A1dEY4QjBkTU1nTTRZSlNST0JyLVdjQ2NxdzNzZ2JoUTAzSVFVZi1QY25wZ2lFbEFkUUtrSWVKaHBSQVVLYko2Nmh3NkMydzlaRkM5ZHM0VVQtZw?oc=5",
       "source_name": "Newsweek",
-      "published": "2026-11-19T08:00:00+00:00",
+      "published": "2026-11-20T08:00:00+00:00",
       "categories": [
-        "H-1B"
+        "Green Card"
       ]
     },
     {
@@ -1285,6 +1377,17 @@
       ]
     },
     {
+      "id": "1338b625b9c27284",
+      "title": "US green card overhaul: What changes for employers and foreign workers?",
+      "summary": "US green card overhaul: What changes for employers and foreign workers? TRT World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1waldZQmNIZU9GOENmYUg4dGNXcDhWeTdZd1NXVzZmaHhVejFoTzVVU2w3czdfXzlubElGX0lpSEg1TUw2NG9WRzdrNWt6YzAzd2NNVmxUY2Y?oc=5",
+      "source_name": "TRT World",
+      "published": "2026-11-18T17:56:08+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
       "id": "d73703be3b2e7669",
       "title": "Federal Judge Blocks Trump's 2026 F-1 Student Visa Restrictions: What International Students Need to Know",
       "summary": "Federal Judge Blocks Trump's 2026 F-1 Student Visa Restrictions: What International Students Need to Know Reddy Neumann Brown PC",
@@ -1318,17 +1421,6 @@
       ]
     },
     {
-      "id": "a5f4686a370c641b",
-      "title": "US proposes tighter rules for employer-sponsored green cards",
-      "summary": "US proposes tighter rules for employer-sponsored green cards Staffing Industry Analysts",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGZuRklLMWRzWlVCNkRUQlo2WTFNTmRXUEJFNmNiS3JqRGRYekhDTmV4N0NUWmt1Ulp3Wi1RUndtUG9YTGJMVFpaNjQzN1Y2Vl82aTlNZzBiOE1oWVZZNjZ3LTRLZmxzSER2SXFmM213Wl9FdGlBeEFKdkg0ZlF2WjhncU13akhoUnBsNTRnQkNwZkhLdkFPX0RfdGZUZUtiU2VtR2JRYUFKQ1otbG9XSkdneVRaNkt1QVUzcDZ2UDhVQWc1dW5teVc0UGVnWXV5UlJSRnc4b1Y1dw?oc=5",
-      "source_name": "Staffing Industry Analysts",
-      "published": "2026-11-18T08:00:00+00:00",
-      "categories": [
-        "Green Card"
-      ]
-    },
-    {
       "id": "6a07a334395fcf3d",
       "title": "U.S. proposes tougher rules for employment-based green cards, longer hiring process",
       "summary": "U.S. proposes tougher rules for employment-based green cards, longer hiring process The Hindu",
@@ -1351,34 +1443,11 @@
       ]
     },
     {
-      "id": "225f5e795a8d2fb0",
-      "title": "Department of Labor moves to end expedited green cards for nurses, physical therapists",
-      "summary": "Department of Labor moves to end expedited green cards for nurses, physical therapists Fierce Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRzhvNktZQlpmWHM4bXpLcWw1cU1IeXdwR2VOUXlqUUREUzN0X0FkTUFiU1FMSG04VlJwR3ZLaG1vaVNLYmN5WWttbmswNnFRYzJaVjNNRlo4Ymt6VFZ0Z05qZk41cHlZdkVsbDJTdVFITzNud1lXSUIzb3V5U0RTRE9NMkE4VnpRcGJobkg3X05Wc3A0a1ZYRHFfaGJUR3I0ZDZMTXEtNkp2emtvSjhkWHdiUzg5ZzB1QzRz?oc=5",
-      "source_name": "Fierce Healthcare",
-      "published": "2026-11-18T08:00:00+00:00",
-      "categories": [
-        "Green Card",
-        "PERM"
-      ]
-    },
-    {
       "id": "4cf6c2f415b0a66c",
       "title": "Trump Administration Targets F-1 Students, Creating Turmoil for Them, U.S. Universities, and U.S. Employers",
       "summary": "Trump Administration Targets F-1 Students, Creating Turmoil for Them, U.S. Universities, and U.S. Employers American Immigration Council",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQzJldTJ6cVFhaEpENDdjckRxZWVBYWNZYUpFdTZIa29BYTF6TjlrM3c5ZHBhZi03Nkhhbnh1NVZIR2V2V0I1ZlBtRy1sWUZWTng4elJYbE9iTG5EdlZTRG16ZnR0ajlPWW1tM19vYkFPUHRTZXlSbnQ2QVlnSGxWUmFJQ3hOUDgtb0Jz?oc=5",
       "source_name": "American Immigration Council",
-      "published": "2026-11-17T08:00:00+00:00",
-      "categories": [
-        "F-1 / OPT / CPT"
-      ]
-    },
-    {
-      "id": "c051c498f5e81d74",
-      "title": "DHS’ 4-year cap on student visa stays struck down by federal judge",
-      "summary": "DHS’ 4-year cap on student visa stays struck down by federal judge Higher Ed Dive",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSklHemhPOFBEY25wVVRNajVMeW1WNTgtLWU0ZUlWTmdNUVZMVTZjUkdSY2kyZjhqaGlqbG5OODRkdkxNQ2lKRW9Rb3paZG4zUHowRU1FeG9FajhsNm90Zm9VQ0lfR2ZGZHJYejBKZ0ZWWFFtdUFtLTY2TkdSekMwNXVLYTRES2s2UDFzOWhsMlYwcXZJWFJjd1VUR2dvQ3pYUUpQUXktZmh2UUE?oc=5",
-      "source_name": "Higher Ed Dive",
       "published": "2026-11-17T08:00:00+00:00",
       "categories": [
         "F-1 / OPT / CPT"
@@ -1496,24 +1565,14 @@
       ]
     },
     {
-      "id": "dfa372e41a00f91c",
-      "title": "Trump team proposes another green card overhaul targeting foreign workers",
-      "summary": "Trump team proposes another green card overhaul targeting foreign workers The Independent",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUNYQmR1dGMyajhYQmpDNkpzMzNncWtBdjZHT3RpWkYtRVV2cC1vS0E0bzNxOUp5dzlBNTRrUVZTd1MzV1ZvNWNubmpTa1NnZ2dJTnJnd2Jmczc0VGJwOURBc0FkOEJMWWFsakdBRmNpX18tbG9LcU5LbUlBdkI3bDBpMnI4TElQeUlMWXZHY2NpcjJPUWNUeXdjTDkwZVN4cE9YXzNIcGNiNGVicFg1SVpWSVFWR1d5eV9uN01R?oc=5",
-      "source_name": "The Independent",
-      "published": "2026-11-16T08:00:00+00:00",
-      "categories": [
-        "Green Card"
-      ]
-    },
-    {
-      "id": "41faf856c067a6ce",
-      "title": "Green Card Update: Labor Department Proposes Sweeping Changes",
-      "summary": "Green Card Update: Labor Department Proposes Sweeping Changes Newsweek",
+      "id": "381ea3c8ba43255e",
+      "title": "Green Card Update: Labor Department Proposes Sweeping PERM Changes",
+      "summary": "Green Card Update: Labor Department Proposes Sweeping PERM Changes Newsweek",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1NNSkwtN2hIVWhEeU1VaGZqM2dmVHdjeFZvRFBYUFY4TGpheERwTklRblpHbkVpOXBuNXNXQUNsNTBzNzZOR0FqaGRicW5xem85TjA0dm94bjJ3bUh2SlhBT21RUm9zakdoWlVWN0g2emF3TVNGTnBDcFVZUm53T2JqSFg5NXcxbFljNDJWazZYSk9mMnZ2b2tvMXVsWnNy?oc=5",
       "source_name": "Newsweek",
       "published": "2026-11-16T08:00:00+00:00",
       "categories": [
+        "PERM",
         "Green Card"
       ]
     },
@@ -1523,6 +1582,17 @@
       "summary": "Labor Department Proposes Stricter Green Card Rules for U.S. Employers Law Commentary",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoMHBsaU8xS3BRblB5bzBnbUhTd2lBczJQekZRdTF6bW8wM25tNWZPN3RZM3NxeWZkNlZRNUFyd1NOTmJLQThLZGRlWUxmbGRLNlgxdE5UZGJISDVZSXZpTnl0WmctVjVhSmZYSENoeGl3aFpXazczWkh6MA?oc=5",
       "source_name": "Law Commentary",
+      "published": "2026-11-16T08:00:00+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
+      "id": "dfa372e41a00f91c",
+      "title": "Trump team proposes another green card overhaul targeting foreign workers",
+      "summary": "Trump team proposes another green card overhaul targeting foreign workers The Independent",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUNYQmR1dGMyajhYQmpDNkpzMzNncWtBdjZHT3RpWkYtRVV2cC1vS0E0bzNxOUp5dzlBNTRrUVZTd1MzV1ZvNWNubmpTa1NnZ2dJTnJnd2Jmczc0VGJwOURBc0FkOEJMWWFsakdBRmNpX18tbG9LcU5LbUlBdkI3bDBpMnI4TElQeUlMWXZHY2NpcjJPUWNUeXdjTDkwZVN4cE9YXzNIcGNiNGVicFg1SVpWSVFWR1d5eV9uN01R?oc=5",
+      "source_name": "The Independent",
       "published": "2026-11-16T08:00:00+00:00",
       "categories": [
         "Green Card"
@@ -1617,17 +1687,6 @@
       ]
     },
     {
-      "id": "18e7fbb0b82941bf",
-      "title": "My Child Aged Out of Our Employment-Based Green Card Case: What Now? - Reddy Neumann Brown PC",
-      "summary": "My Child Aged Out of Our Employment-Based Green Card Case: What Now? - Reddy Neumann Brown PC Reddy Neumann Brown PC",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzN3MkxsSzNwandDZWV5a04zYjZkdkxsTWVZSE8zdHRINHRiOGt1WlNybmhaUTE0WFVqejNfNmtlRzMzeE9UUkZvWVI2RkM2MGR4YldnV3ZZd3NxM0NJZmxuYk04RUJDVzlPb0tybG95bXNMS1QyMHJNQlBuY2VfdnZCNE1VaGgyRW1JSTMzeDVaT0loU0R2NTlB?oc=5",
-      "source_name": "Reddy Neumann Brown PC",
-      "published": "2026-11-11T08:00:00+00:00",
-      "categories": [
-        "Green Card"
-      ]
-    },
-    {
       "id": "bd72e1e5afcd7eb9",
       "title": "Employment-Based Green Card Backlog Falls by About 41,000 in One Month",
       "summary": "Employment-Based Green Card Backlog Falls by About 41,000 in One Month International Legal and Business Services Group",
@@ -1658,6 +1717,17 @@
       "published": "2026-11-06T20:57:01+00:00",
       "categories": [
         "Official USCIS News"
+      ]
+    },
+    {
+      "id": "12aaf5ac3c2f5444",
+      "title": "Green Card Backlog Hits 1.56 Million as Job-Based Filings Double",
+      "summary": "Green Card Backlog Hits 1.56 Million as Job-Based Filings Double immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbEJtVE5LbjlyS05hWXpkRXFHUlpMdFRKel9NUGNyQWtRZ3hpbUhwZmZObUtpVkxZRmNVa3B6dXd6OFF0dEkxSGJzZTVXYmpUWFBDUkRyNW9faFo5TklBMG8xd3NFS0czX203UlFHM1p6WFNIeXM5Rm5aTnV1bjBmS0huQQ?oc=5",
+      "source_name": "immigration-analytics.com",
+      "published": "2026-11-04T08:00:00+00:00",
+      "categories": [
+        "Green Card"
       ]
     },
     {
@@ -1693,6 +1763,50 @@
       "categories": [
         "H-1B",
         "PERM",
+        "Green Card"
+      ]
+    },
+    {
+      "id": "253e83349899c330",
+      "title": "Immigrant Visa Interview Pause Continues as Some Consulates Issue Public Charge Interview Guidance",
+      "summary": "Immigrant Visa Interview Pause Continues as Some Consulates Issue Public Charge Interview Guidance EB-5 Insights",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTVBsdlctdzdlcHNXWTdyNkFBcEtMX3VNSW41S25iWlJ5bmVzVGpVN3J2X2lNUVp2S0RvUzNzYWdIYUVqQzN3c3dOa1g4bW82QXZEQjNkeFZWS1F6aHhHOGdHVnRMY28zMHc2WmEwV0dnQ2JUY1llYm9GNEpqR1lrUGlTekpuWHhPR3d1ZmMtTk1kNEpyUjUzQ3BVcmtBamxPZ1VlamxSU2Q2clZvZjl3MGZrRW4wbzh0VnVfTWg5UmZEcTZQYXJ1ZEw0TWZaVG0tV2RDZg?oc=5",
+      "source_name": "EB-5 Insights",
+      "published": "2026-11-02T08:00:00+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
+      "id": "a82a9f36ce3a14af",
+      "title": "Supreme Court Clarifies When Returning Green Card Holders May Be Treated As Applicants For Admission",
+      "summary": "Supreme Court Clarifies When Returning Green Card Holders May Be Treated As Applicants For Admission Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOHVHbm9nNG5iVHZFaGQ1VWh6ZDNQYklJLVRIVTFSSkNPcjZuRGZ6ZHRQeFA2bGMzSkxodVdmX3RUMTczSS1lVmRJVHcwMFpnUXk3Vkp1UUNDTzUwR3VaRTJYV3RZZWVZLWRGOFg5RDBvUFd3OTlMR3RnUm1tWmQwRUxadUplSUVZamxRZ19OSk9URjdsRXdSaWw4elRxd25RLTJxNF9aRWp2UVVpSndhcDdYSUxNZ2gxWGxPMFRvaURxTmFtWUw0QzFwZ2I1TDRVMmh6Y1FvSlJ3TmZ0LW9VbllWZnBqNFUtUGVrYld0ekdiaENacnhj?oc=5",
+      "source_name": "Legal 500",
+      "published": "2026-11-02T00:11:49+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
+      "id": "ce257950afa61e5e",
+      "title": "Treats From USCIS To LPRs: Green Card Validity Extension",
+      "summary": "Treats From USCIS To LPRs: Green Card Validity Extension Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZjB1QmRZVHNZeXc2TFVEclBrcmQ4ZnpiaGloc25BcUVRNWxMUlJ6SVpBdVczUGFudVU4TEc2ckxMQkZQeVdnTnhacExOLThMVkhfNmZER2pRbDNwenlXZTdoLVJXT05mQXU4b1l4QnNtdVNJTDdQWlN0M2xSai1zVlowdGs1Rkk4dGM1eENDZHh3WGoyS3JRYm1HTWsza0I2SXIxaThjRXREa2JzaDI1TmlqMTJ0cnk1VzBR?oc=5",
+      "source_name": "Legal 500",
+      "published": "2026-10-31T09:37:50+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
+      "id": "179d90b3f5cf3500",
+      "title": "USCIS Extends Green Card Validity For Naturalization Applicants",
+      "summary": "USCIS Extends Green Card Validity For Naturalization Applicants Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSVdNMkNDUk92TkhRWWctUmRBOUlma3c2TEVwS19ROFg0d2tQeXpOemRzdjUtcXExVzA2LVFBSE1FOWZ6bzdUUEI1dUtSV3pLSC1yREE4QmxjRTZxb2Vqb1FFTGM3ZnZudnlJel9fUS0zenZXYThxLTl0UTRmZV9vN2xWaXFJT2RGRVl2bUJLYjFlVWIyd1RWOUpCcF9wMmZFVl8tTXFKRXN4MmVQaUFjcGYwNDVQRk9BaVhiVFFZa3RHSGJYNWc?oc=5",
+      "source_name": "Legal 500",
+      "published": "2026-10-31T00:21:12+00:00",
+      "categories": [
         "Green Card"
       ]
     },
@@ -1852,6 +1966,28 @@
       ]
     },
     {
+      "id": "53f05ddcebfc2d58",
+      "title": "California, Texas, New York lead US green card filings",
+      "summary": "California, Texas, New York lead US green card filings The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVRZMGtUc2RyakctaXpkak5TVmZjQlRTMDVYanFONGloblpSUk5TcDdQWG0wczcwYktDcjdDZEtzNXN6eUJRblFlQzhmMGswMm1zMkZzbVZxbVVXZy1vYks1Mmk1cUhiNElGcGlBdnY4cHRwbnEzWkN3aG80dzVtRVNJQUxldmZTQi1uYWF3MXBoamplay0yQnM2anc5SkhORllJdUJucw?oc=5",
+      "source_name": "The American Bazaar",
+      "published": "2026-10-22T07:00:00+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
+      "id": "45099df177982589",
+      "title": "October 2026 Visa Bulletin : FY 2027 Brings Employment-Based Visa Movement",
+      "summary": "October 2026 Visa Bulletin : FY 2027 Brings Employment-Based Visa Movement Ogletree",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSG9ia2RacmtxWGJwaWRvM1MwcHJuV1NGRVRWT0ppQkFoejVRTG1iY0cxYVFZNEhsTTVnakVWdjFaZzhHc1FfdGQyTTZpcU9xU1NhZ0lvV1FNTHFvQ3ZlcWNxeFVlZUI4endRaWVha1VQY1Jzd2dsdkl5dVI4Qmg4OTFtYXpVLXYxSEJOcjlSRGx3Sy0wY19Ga1V0VEI4RElrekZCZUlGemtCSEVrbVc0YUozVHR0dXdHdXE0OGVIRHdyQQ?oc=5",
+      "source_name": "Ogletree",
+      "published": "2026-10-21T07:00:00+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
       "id": "9bb1d7130d5c902f",
       "title": "Trump's green card curbs test Indian tech workers' American dream",
       "summary": "Trump's green card curbs test Indian tech workers' American dream BBC",
@@ -1859,8 +1995,7 @@
       "source_name": "BBC",
       "published": "2026-10-21T07:00:00+00:00",
       "categories": [
-        "Green Card",
-        "PERM"
+        "Green Card"
       ]
     },
     {
@@ -1942,17 +2077,6 @@
       "published": "2026-10-17T07:00:00+00:00",
       "categories": [
         "PERM"
-      ]
-    },
-    {
-      "id": "45099df177982589",
-      "title": "October 2026 Visa Bulletin : FY 2027 Brings Employment-Based Visa Movement",
-      "summary": "October 2026 Visa Bulletin : FY 2027 Brings Employment-Based Visa Movement Ogletree",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSG9ia2RacmtxWGJwaWRvM1MwcHJuV1NGRVRWT0ppQkFoejVRTG1iY0cxYVFZNEhsTTVnakVWdjFaZzhHc1FfdGQyTTZpcU9xU1NhZ0lvV1FNTHFvQ3ZlcWNxeFVlZUI4endRaWVha1VQY1Jzd2dsdkl5dVI4Qmg4OTFtYXpVLXYxSEJOcjlSRGx3Sy0wY19Ga1V0VEI4RElrekZCZUlGemtCSEVrbVc0YUozVHR0dXdHdXE0OGVIRHdyQQ?oc=5",
-      "source_name": "Ogletree",
-      "published": "2026-10-16T07:00:00+00:00",
-      "categories": [
-        "Green Card"
       ]
     },
     {
@@ -2149,6 +2273,28 @@
       ]
     },
     {
+      "id": "c459f44ef36502f7",
+      "title": "Trump administration freezes green cards for Microsoft, IT firms, probes universities",
+      "summary": "Trump administration freezes green cards for Microsoft, IT firms, probes universities Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNenk2MHZ3TFhxRjBqU1pTRmZvNFRUYy1CSG5rXzNSeGRqS05lLUlIRlBYM3hTQ3d4dUwyVmdtc0Z4cVhqOUdKZmh0VWhjQmxldjZKejR3WGxzOEdXZEJwVUxXN0pOelgzcndVakpzWHFiNHFIWi1aZkM1SjdfNFB1dG9hcGVEZTlYdmg0ckJ1MmtqMVBNUEl1MHJBVkxmSGdJVDlXS2ZENlpQY3FRSzB1NQ?oc=5",
+      "source_name": "Reuters",
+      "published": "2026-10-09T07:00:00+00:00",
+      "categories": [
+        "Green Card"
+      ]
+    },
+    {
+      "id": "223a7db98de56e92",
+      "title": "The tech green-card program under attack from Trump",
+      "summary": "The tech green-card program under attack from Trump Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1hHTXgzeWc3WFZOUDJMdFg1dGQyNFhDSVBwZV9sTHliMzUwcjltTVNvWlowXzBfNUFwcHRMcHpjbnFOQ1NsUDd4U3hHU0d5MHNFek5HN3dIeXRZSWJqWDdvdlY2OEdMZm9La3BBUU80SVE2Y3RiMTEtZlNBSWZkMFNPdjVTQXBYWXdoZEF6dnJvbjVHcDI2WlJXS3lsem52b1dkM2c2UW1PZ1o0?oc=5",
+      "source_name": "Reuters",
+      "published": "2026-10-09T07:00:00+00:00",
+      "categories": [
+        "PERM"
+      ]
+    },
+    {
       "id": "b7cfa6ef35d5aabf",
       "title": "PERM suspension does not automatically affect existing H-1B visas: MEA",
       "summary": "PERM suspension does not automatically affect existing H-1B visas: MEA DD India",
@@ -2169,17 +2315,6 @@
       "published": "2026-10-09T07:00:00+00:00",
       "categories": [
         "Green Card",
-        "PERM"
-      ]
-    },
-    {
-      "id": "528cb0acb91aa57c",
-      "title": "Adobe, Microsoft among tech giants suspended from foreign visa program",
-      "summary": "Adobe, Microsoft among tech giants suspended from foreign visa program SFGATE",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jeXFjN1p1SXFrSVlQRGNVUE4zLXQxQTJpOGhSTlp6WnlvZE9UaTZWSmM4YTU4OUJNRV9EcTRaSUlGS1R5cWQ5ckhyOWsyY3ZqclNLbGpRckFONkdqTGFleUhXbmxWNDhXQ25VazdBTWVLcDd0amRZVWxn?oc=5",
-      "source_name": "SFGATE",
-      "published": "2026-10-09T07:00:00+00:00",
-      "categories": [
         "PERM"
       ]
     },
@@ -2417,17 +2552,6 @@
       ]
     },
     {
-      "id": "8d3ead99c1236708",
-      "title": "Microsoft, Adobe blocked from green-card program amid visa fraud crackdown",
-      "summary": "Microsoft, Adobe blocked from green-card program amid visa fraud crackdown KOKI FOX 23",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQTdCZ2NkS0xMRUhZWThKUThINUJFQ3h1cVZORmcxaXFsanMzcjI3WGhkYmpsLVFIUEFNU1d4VHNpYjJzUHRJOG4yeGhRT0U1b2IxeldIdUNlNGM1YndVZGdlUkYzUXpzTXlFUUt0VnRPNUJTcFNKZ3VvZzYwOGRWOU4wQ3J0bHNhU3dPRWQxemRjWUo5LXlZRlFzQ2pqSFpSbkxtbUR4Z0toR050cjBYQ3E0akFicEt0U0JHOUFYMldyaGx3ekxLNVBzS0NRT3hvR2pBSWV5SG9ERGxDMk53djNRbmJDRjlFVm12clhRbTBDQzktR3NJZ2w3dThJaUc3MHF4bWJqNWt3QWd5dUJpUjIzc2k2SE0?oc=5",
-      "source_name": "KOKI FOX 23",
-      "published": "2026-10-08T07:00:00+00:00",
-      "categories": [
-        "PERM"
-      ]
-    },
-    {
       "id": "69f6104012f95929",
       "title": "White House blocks Microsoft from foreign worker hiring programme",
       "summary": "White House blocks Microsoft from foreign worker hiring programme BBC",
@@ -2463,11 +2587,11 @@
       ]
     },
     {
-      "id": "8dc386407fc646dc",
-      "title": "Microsoft and Major IT Firms Suspended From Green Card Sponsorship",
-      "summary": "Microsoft and Major IT Firms Suspended From Green Card Sponsorship immigration-analytics.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTF4ZVNyOXk0OFgxWHV2dzc4cVBBdWdjYXBabkJ1TTBzYlNHNXJFTU5aVS1XajBnUHVuRk1FY2JjRjdzQ1NONWdPT2pCWFZ2XzcxcnVwYUI2Rlp1MFdCWFdnaXFMaVVRWHQxVUdKRDJycmVHeDFiVVZLQ0lHRklkcE5uVnB3Q1FzYzNXV2NqUGtvQXNpSHVVdDVfazBZbVVnd2loOU1KaHNhYkJrTzRHajhB?oc=5",
-      "source_name": "immigration-analytics.com",
+      "id": "7ab7eb504eb67496",
+      "title": "Microsoft responds to green card program suspension, Trump administration alleging fraud",
+      "summary": "Microsoft responds to green card program suspension, Trump administration alleging fraud KOMO",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOUTNFOGstNXpnanlXcWJYNEtfOTU2Sjczc2ZLQlJmZXdnZVg1MmdsY3Jzam5WVjNXY3E4VjJkOG1jSjZpTzl6NmRlRS0xaWNrekVrdWl1alhEdVdzQm9IcjRMZU1NR2hOZXljUTJQZ2EyTUlmS3RwVGtuUmtENjFkazVrUFJyWnluLXBqR1JGRmotZ3o0QklGRGJhQTdxYmhDVmk3emJYOG5OdFFQemZKS3RqNlBPNmMtVG5SZkNyVEtiOWhmdU1iZU9xcUJHeS11RFd5SklveGh3dXR2UjY5elEwTkN0dXFNaEx6SFhGZ25EMnVtVEhMaUl0RGtEeU1KMEQ5alRiOHM3RkpsQjNjV0pObEQ3dVB4a2RkUDdTbzFGUTlUc2IyN2ZCRU5JQ28?oc=5",
+      "source_name": "KOMO",
       "published": "2026-10-08T07:00:00+00:00",
       "categories": [
         "Green Card",
@@ -2475,11 +2599,11 @@
       ]
     },
     {
-      "id": "7ab7eb504eb67496",
-      "title": "Microsoft responds to green card program suspension, Trump administration alleging fraud",
-      "summary": "Microsoft responds to green card program suspension, Trump administration alleging fraud KOMO",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOUTNFOGstNXpnanlXcWJYNEtfOTU2Sjczc2ZLQlJmZXdnZVg1MmdsY3Jzam5WVjNXY3E4VjJkOG1jSjZpTzl6NmRlRS0xaWNrekVrdWl1alhEdVdzQm9IcjRMZU1NR2hOZXljUTJQZ2EyTUlmS3RwVGtuUmtENjFkazVrUFJyWnluLXBqR1JGRmotZ3o0QklGRGJhQTdxYmhDVmk3emJYOG5OdFFQemZKS3RqNlBPNmMtVG5SZkNyVEtiOWhmdU1iZU9xcUJHeS11RFd5SklveGh3dXR2UjY5elEwTkN0dXFNaEx6SFhGZ25EMnVtVEhMaUl0RGtEeU1KMEQ5alRiOHM3RkpsQjNjV0pObEQ3dVB4a2RkUDdTbzFGUTlUc2IyN2ZCRU5JQ28?oc=5",
-      "source_name": "KOMO",
+      "id": "8dc386407fc646dc",
+      "title": "Microsoft and Major IT Firms Suspended From Green Card Sponsorship",
+      "summary": "Microsoft and Major IT Firms Suspended From Green Card Sponsorship immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTF4ZVNyOXk0OFgxWHV2dzc4cVBBdWdjYXBabkJ1TTBzYlNHNXJFTU5aVS1XajBnUHVuRk1FY2JjRjdzQ1NONWdPT2pCWFZ2XzcxcnVwYUI2Rlp1MFdCWFdnaXFMaVVRWHQxVUdKRDJycmVHeDFiVVZLQ0lHRklkcE5uVnB3Q1FzYzNXV2NqUGtvQXNpSHVVdDVfazBZbVVnd2loOU1KaHNhYkJrTzRHajhB?oc=5",
+      "source_name": "immigration-analytics.com",
       "published": "2026-10-08T07:00:00+00:00",
       "categories": [
         "Green Card",
@@ -2521,17 +2645,6 @@
       ]
     },
     {
-      "id": "7dfaf6b1d193b55d",
-      "title": "US Bars Microsoft, Indian Firms From Visa Program in Blow (2)",
-      "summary": "US Bars Microsoft, Indian Firms From Visa Program in Blow (2) Bloomberg Law News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnlrNnpCTFlwMUZvOE05Wm9QS1lEdEtEanc4VFRwRm9meHEtZUExMUw0SHpNYWFXbzRkYVotams1bU5zcHhaYm9tR1VtQmw2S2toN1Vac1Utc0pUV0hsVHJFdTNZcmo4azBtd2k4MEY2TkJYSlFsZmFyb3VqUEdhdnVWUWtuVHdOMDFlbGZyVlNjQTdPSEVZRzhqTUs1ZDJUM0N4dzdPUkZZYVRGSnlR?oc=5",
-      "source_name": "Bloomberg Law News",
-      "published": "2026-10-08T07:00:00+00:00",
-      "categories": [
-        "PERM"
-      ]
-    },
-    {
       "id": "ce326bfdfbfc6f9c",
       "title": "U.S. freezes Microsoft, Adobe, Infosys green-card applications over alleged fraud",
       "summary": "U.S. freezes Microsoft, Adobe, Infosys green-card applications over alleged fraud BNN Bloomberg",
@@ -2550,18 +2663,6 @@
       "source_name": "New York Post",
       "published": "2026-10-08T07:00:00+00:00",
       "categories": [
-        "PERM"
-      ]
-    },
-    {
-      "id": "e0ab91a4994667a5",
-      "title": "US suspends Microsoft, Adobe and 6 IT firms from key green card certification program",
-      "summary": "US suspends Microsoft, Adobe and 6 IT firms from key green card certification program Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWFBLcDNYMk1YZktWLUd3ZW5HV0U0X1RVR0lQRXRDRE1LZU1PaGZOa1RIWmZJeGxhVzZwbnZGSjFCRmszSFh1dWhwaTVuYURWT0FlZWtrYmZESkk2Z0hUNTJGWXM4RGM4MUVWMl9vUXVkdE1GX0N5cXlXY3lrcGdOU05KNG1peUszN1lvREhTXzQ3RVk?oc=5",
-      "source_name": "Interesting Engineering",
-      "published": "2026-10-08T07:00:00+00:00",
-      "categories": [
-        "Green Card",
         "PERM"
       ]
     },
@@ -2595,28 +2696,6 @@
       "url": "https://www.americanimmigrationcouncil.org/press-release/lawsuit-challenges-uscis-green-card-policies-separate-families/",
       "source_name": "Immigration Impact (American Immigration Council)",
       "published": "2026-10-05T18:59:21+00:00",
-      "categories": [
-        "Green Card"
-      ]
-    },
-    {
-      "id": "00e5652421c192ee",
-      "title": "Lawsuit Challenges New Green Card Policies",
-      "summary": "Lawsuit Challenges New Green Card Policies American Immigration Council",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkh0aHVfZk9GS0VGMTFGWnVwUDIzbHVPYUJzeTFCYWw2NXRyYzJycFhxSkZONnJyTS02RTd6d2RmVTNDcEdHd0dmQUxzemNrVUdSWVFRWXl6bnNfbGpCaEVBTnBvb3h4NTF0anRnOWdiRjU4QUZ3Wm53TmM1WVdKMjRIcHBUYkhyMFZVNERERnB0V2dPbjNBMUNqNGFrMldFNzdEMTU4MS1NZnFYSUVjTUJURkotLWR1NGFRag?oc=5",
-      "source_name": "American Immigration Council",
-      "published": "2026-10-05T07:00:00+00:00",
-      "categories": [
-        "Green Card"
-      ]
-    },
-    {
-      "id": "b26ad55ef6a5ef1f",
-      "title": "Lawsuit Challenges USCIS Policies Restricting Adjustment of Status for Lawful Permanent Residence",
-      "summary": "Lawsuit Challenges USCIS Policies Restricting Adjustment of Status for Lawful Permanent Residence American Immigration Council",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcTUwTWx3Vm1kNHIzZk9Na0Zob01sWTJkUEFSZTE5VDZPTXhzMnU4cEJiWHA2eWNrUGRYTk9MbHN4ck5uRENEZi1CakxIYzJENWdIUUVDMm9fOEZ3cDJJRkxZV0lxXzdmQkNxU3gyWWpnZGktVmxOblo3MVZkbUJQcmh4R0xSV01KcS1LRENVdThWUQ?oc=5",
-      "source_name": "American Immigration Council",
-      "published": "2026-10-05T07:00:00+00:00",
       "categories": [
         "Green Card"
       ]
